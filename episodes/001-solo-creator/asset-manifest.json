@@ -1,0 +1,227 @@
+[
+  {
+    "path": "audio/effects/airy-whoosh.mp3",
+    "bytes": 266925,
+    "sha256": "431796e09acbe093f5076b7845ca21fcd6717dc4bdcb2c9728fffd8cd42d38d6"
+  },
+  {
+    "path": "audio/effects/camera-flash.mp3",
+    "bytes": 28206,
+    "sha256": "a08acc37621833e0087ff812a445eefa2e6b660d87b26897384996dc5675b59b"
+  },
+  {
+    "path": "audio/effects/camera-shutter.mp3",
+    "bytes": 14925,
+    "sha256": "9c88ea486dff8069141f5ca5929cff889d7e59f44db77fdb3534dd3294f92961"
+  },
+  {
+    "path": "audio/effects/confirm-light.mp3",
+    "bytes": 26175,
+    "sha256": "e50e9258711d282c055f2f87e7653b4f8621b14267720520d6e250d8b206afdb"
+  },
+  {
+    "path": "audio/effects/cta-notification.mp3",
+    "bytes": 7433,
+    "sha256": "815378b74d5ac47c2d8aef7e6d263a0fcb2cea6c1061f0f4b0abf25c1c8348bd"
+  },
+  {
+    "path": "audio/effects/cues.json",
+    "bytes": 4964,
+    "sha256": "1613bad5da72fe3a46d9938c8f7e468b73db0949caa2138031e0b9558997a1ea"
+  },
+  {
+    "path": "audio/effects/full-shimmer.mp3",
+    "bytes": 102003,
+    "sha256": "bdf2bd03708bd9cdd7bf9e2e13d1db3626def80ec11db27ef2e846d2196cecbd"
+  },
+  {
+    "path": "audio/effects/install-confirm.mp3",
+    "bytes": 14848,
+    "sha256": "8cbafcffe82e6a22351592631df333e044373a8a426bc1d6cf585f395be6a16f"
+  },
+  {
+    "path": "audio/effects/light-swoosh.mp3",
+    "bytes": 48175,
+    "sha256": "5d680f53dda1ffb47738ce62b0d95a97e65385e9bf9c8abcfe2f95258ec30025"
+  },
+  {
+    "path": "audio/effects/mechanical-tick.mp3",
+    "bytes": 178523,
+    "sha256": "6556453433cbaf12c180503c1baef69b9d88c287279bf94bb65088749852c623"
+  },
+  {
+    "path": "audio/effects/mouse-click.mp3",
+    "bytes": 234924,
+    "sha256": "34657d6db7fe6ea2fb69f28b3c66f6d538aee2c5e5b9ec2d3f46e1f1f20986f3"
+  },
+  {
+    "path": "audio/effects/send-click.mp3",
+    "bytes": 9710,
+    "sha256": "3a3e9638fb849f78d911bdef99fc074ab5e38af6c1cbf89136d34da975d81a91"
+  },
+  {
+    "path": "audio/effects/watch-wind.mp3",
+    "bytes": 410819,
+    "sha256": "340b05aa7d22f7b332d672daa3c756336759b74918f81f468299fae540a76fc6"
+  },
+  {
+    "path": "audio/effects/wide-swoosh.mp3",
+    "bytes": 33486,
+    "sha256": "f73ecb76510a207195ca7af854e75ae3348bfa4703b9c30a670dbdcecf54ada3"
+  },
+  {
+    "path": "audio/final-mix.wav",
+    "bytes": 4162638,
+    "sha256": "d496a417eb8cf9ab0b985329cf8b84436860ce0d4082cc0c791ff034d4c73a05"
+  },
+  {
+    "path": "audio/music/a-journalists-dream.mp3",
+    "bytes": 8062713,
+    "sha256": "44a91cebf21b8e75928ba4f84b107c801acbeec36a018b4813cca05abc3ca4e5"
+  },
+  {
+    "path": "audio/voice/approved-fish-audio-guide.wav",
+    "bytes": 626182,
+    "sha256": "2939f538a512c4438efebe50731471c3f200bb0618e69c144ff31e9052257ecb"
+  },
+  {
+    "path": "audio/voice/native-dialogue.wav",
+    "bytes": 3909102,
+    "sha256": "eaa2308713516b04889458ea779774ec69aca0ee5cea99b9c19d214523669bd6"
+  },
+  {
+    "path": "captions/final-captions.json",
+    "bytes": 1698,
+    "sha256": "7d4b04d45f29cf4700add82ae2dece1f883293be47b15307162f622ba23e3734"
+  },
+  {
+    "path": "captions/final-captions.srt",
+    "bytes": 1128,
+    "sha256": "362d55a7001a22ce265a4359c1488a142c856381588fe4ce78878cf39a0d14c3"
+  },
+  {
+    "path": "captions/source-word-timing.json",
+    "bytes": 8131,
+    "sha256": "7ff2dd8cc7ed007db664cbb625668971e457bfdf244b5b6f150072e0b2277c81"
+  },
+  {
+    "path": "references/01-front-medium.png",
+    "bytes": 1910347,
+    "sha256": "f7e7e323a21bcdbdebd8572ffd25e1a21ceda6ef33e384a442783f481ba4abe5"
+  },
+  {
+    "path": "references/02-neutral-face.jpg",
+    "bytes": 480479,
+    "sha256": "16d585598762b7255479216176e1bcaa31e5df7aa964bf2e6367b702683bde24"
+  },
+  {
+    "path": "references/03-smile-and-teeth.png",
+    "bytes": 3445092,
+    "sha256": "21d59cd14359b791f730e467e8674466b66621fb3c8040bf86d119a6cc0f8df7"
+  },
+  {
+    "path": "references/04-three-quarter.png",
+    "bytes": 1832981,
+    "sha256": "72af82455bf59466d28db7a2fbd39c3ba77d4d6c3fe76261a2aaf9e9dc81dea9"
+  },
+  {
+    "path": "references/05-front-close-up.png",
+    "bytes": 1919473,
+    "sha256": "3f56ff4705819d9eb1e42970d8d6b09726bdcdf7d61fdcf565b7a0f0619ba634"
+  },
+  {
+    "path": "references/avatar-reference-sheet.png",
+    "bytes": 1784743,
+    "sha256": "95edee3418eb1612d263b04a9fa6b44357fd655ec33d57e12ffd96eb3bfef63e"
+  },
+  {
+    "path": "references/codex/chat.png",
+    "bytes": 9868,
+    "sha256": "f2e34612e99b3c788f2ef20f87ab88680caf8dd6b25569b2acb5b8f82cbacadf"
+  },
+  {
+    "path": "references/codex/chip.png",
+    "bytes": 2533,
+    "sha256": "364059e6b5ceefadc9816f6b2b3967b8feb4e2cfbceb24250425956c10dc55ff"
+  },
+  {
+    "path": "references/codex/detail.png",
+    "bytes": 29636,
+    "sha256": "86079494a538389d8e3a71dd9f8e006a05d05ef4694de02d96db72e3c1f32465"
+  },
+  {
+    "path": "references/codex/home.png",
+    "bytes": 49717,
+    "sha256": "79588785ce0967202c0ef5d8a80110a421501fd81fd859b6d43baf0383ca143d"
+  },
+  {
+    "path": "references/codex/plugin.png",
+    "bytes": 20745,
+    "sha256": "474a58a28b3639c1dafcb4feb7576b37adb5ef423ad49af0347fd212b2ecc314"
+  },
+  {
+    "path": "references/codex/search_result.png",
+    "bytes": 13268,
+    "sha256": "ca2def1c1864269dad0b93c1ff93e1fd7d64b8c7c15bb9c7138e8cc52ac03f9c"
+  },
+  {
+    "path": "references/distribution-preview.jpg",
+    "bytes": 20047,
+    "sha256": "45abe2b9accc28d7dbd8a23a1509e44a52cb585bfb221b067b0103db66e5ca00"
+  },
+  {
+    "path": "references/social-icons/facebook.png",
+    "bytes": 5891,
+    "sha256": "74e20a7b964436d5e3cb19000c4af51543df38b3f2812e8b70ce14a8eb409c10"
+  },
+  {
+    "path": "references/social-icons/instagram.png",
+    "bytes": 19276,
+    "sha256": "0f9b07586ddb516b0857cec61020012880c5f4ea4d76c14d0a57272bec9286a5"
+  },
+  {
+    "path": "references/social-icons/linkedin.png",
+    "bytes": 5674,
+    "sha256": "bd986023cb9d2b283b754d388c3346545ffdb17b8ae9c3bc719ea0c65f5e382f"
+  },
+  {
+    "path": "references/social-icons/threads.png",
+    "bytes": 7414,
+    "sha256": "c2af8fa631308faf0a4f29e3da8fb353b8a31c3f88ac507156c0fb5dd35177db"
+  },
+  {
+    "path": "references/social-icons/tiktok.png",
+    "bytes": 7691,
+    "sha256": "1eb360e00c6e73cae7093bae634477f82455c1e5e24b962a4e5ad65a646fdb0c"
+  },
+  {
+    "path": "references/social-icons/x.png",
+    "bytes": 5165,
+    "sha256": "38a60da70ce9c8f2c394c1dd4023b6c09469fdd2429a4649c06cb1df8ac5231c"
+  },
+  {
+    "path": "references/social-icons/youtube.png",
+    "bytes": 2634,
+    "sha256": "e5fa79860960076409b7c17c9c937ab6a19a1d7ce1253fbda97ef36a7cddb595"
+  },
+  {
+    "path": "video/final-reel.mp4",
+    "bytes": 12477263,
+    "sha256": "9d8161998c800f3456a55e20f79876d1e37002651e8196ba5d16dcf9c28b5b10"
+  },
+  {
+    "path": "video/magi-2-over-shoulder.mp4",
+    "bytes": 3563317,
+    "sha256": "09eca8d7ecd5d1293e00a14177aca07ab9043e8d1dec505d8db87a11ac4b1f36"
+  },
+  {
+    "path": "video/magi-2-primary-take.mp4",
+    "bytes": 14684495,
+    "sha256": "a8d3bf250e8ffa59aca1fbd1adbaee532eddab3f0bce92318f62ca3b2ddfdbe3"
+  },
+  {
+    "path": "video/poster.jpg",
+    "bytes": 13837,
+    "sha256": "9ba89488a20ea829476476dca6cc5b03a5599278e1d8cafb71c6ddfcdb94d0ee"
+  }
+]

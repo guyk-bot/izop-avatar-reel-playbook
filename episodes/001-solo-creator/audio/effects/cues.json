@@ -1,0 +1,152 @@
+[
+  {
+    "file": "airy-whoosh.mp3",
+    "original_filename": "ES_Swooshes, Whoosh, Airy, Wind, Deep, Variations 01 - Epidemic Sound.mp3",
+    "edit_start": 0.14,
+    "final_start": 0.14,
+    "source_window": 0.66,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -25,
+    "action": "Opening air"
+  },
+  {
+    "file": "watch-wind.mp3",
+    "original_filename": "ES_Clocks, Mechanics, Old Pocket Watch, Winding Mechanism 02 - Epidemic Sound.mp3",
+    "edit_start": 2.0,
+    "final_start": 2.0,
+    "source_window": 0.29,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -24,
+    "action": "FULL CREW title"
+  },
+  {
+    "file": "camera-flash.mp3",
+    "original_filename": "ES_Communications, Camera, Take Photo, Designed, Flash, Shutter Click - Epidemic Sound.mp3",
+    "edit_start": 2.5,
+    "final_start": 2.5,
+    "source_window": 0.42,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -15,
+    "action": "ג€˜Shot themג€™"
+  },
+  {
+    "file": "light-swoosh.mp3",
+    "original_filename": "ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.mp3",
+    "edit_start": 4.58,
+    "final_start": 4.58,
+    "source_window": 0.61,
+    "duration_note": "Final tail compressed by 35 ms across the post-solo edit",
+    "pre_mix_peak_dbfs": -23,
+    "action": "SOLO. title"
+  },
+  {
+    "file": "camera-shutter.mp3",
+    "original_filename": "ES_Communications, Camera, KMZ Zenit 12XP Camera, Shutter 01 - Epidemic Sound.mp3",
+    "edit_start": 7.89,
+    "final_start": 7.41,
+    "source_window": 0.52,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -20,
+    "action": "Reference sheet"
+  },
+  {
+    "file": "mechanical-tick.mp3",
+    "original_filename": "ES_Robots, Movement, Transformer, Light Mechanics 02 - Epidemic Sound.mp3",
+    "edit_start": 10.32,
+    "final_start": 9.84,
+    "source_window": 0.65,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -24,
+    "action": "MAGI-2 title"
+  },
+  {
+    "file": "wide-swoosh.mp3",
+    "original_filename": "ES_Swooshes, Whoosh, Designed, Swoosh, Wide - Epidemic Sound.mp3",
+    "edit_start": 11.8,
+    "final_start": 11.32,
+    "source_window": 0.62,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -25,
+    "action": "Codex reveal on ג€˜shotג€™"
+  },
+  {
+    "file": "confirm-light.mp3",
+    "original_filename": "ES_User Interface, Click, UI Buttons, Confirm, Light - Epidemic Sound.mp3",
+    "edit_start": 12.16,
+    "final_start": 11.68,
+    "source_window": 0.18,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -23,
+    "action": "Plugins click"
+  },
+  {
+    "file": "mouse-click.mp3",
+    "original_filename": "ES_Computers, Keyboard & Mouse, Mouse, Logitech FC, Right Click, Various Single - Epidemic Sound.mp3",
+    "edit_start": 13.2,
+    "final_start": 12.72,
+    "source_window": 0.16,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -24,
+    "action": "iZop result click"
+  },
+  {
+    "file": "install-confirm.mp3",
+    "original_filename": "ES_User Interface, Alert, Tonal, Digital Button Confirm - Epidemic Sound.mp3",
+    "edit_start": 13.8,
+    "final_start": 13.32,
+    "source_window": 0.42,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -21,
+    "action": "Install click"
+  },
+  {
+    "file": "confirm-light.mp3",
+    "original_filename": "ES_User Interface, Click, UI Buttons, Confirm, Light - Epidemic Sound.mp3",
+    "edit_start": 15.14,
+    "final_start": 14.66,
+    "source_window": 0.18,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -24,
+    "action": "Add iZop to chat"
+  },
+  {
+    "file": "send-click.mp3",
+    "original_filename": "ES_User Interface, Click, UI Buttons, Confirm, Menu - Epidemic Sound.mp3",
+    "edit_start": 15.72,
+    "final_start": 15.24,
+    "source_window": 0.24,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -21,
+    "action": "Send click"
+  },
+  {
+    "file": "light-swoosh.mp3",
+    "original_filename": "ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.mp3",
+    "edit_start": 16.65,
+    "final_start": 16.17,
+    "source_window": 0.55,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -24,
+    "action": "Distribution reveal"
+  },
+  {
+    "file": "full-shimmer.mp3",
+    "original_filename": "ES_Games, Video, Positive, Shimmer, Bright - Epidemic Sound.mp3",
+    "edit_start": 17.29,
+    "final_start": 16.81,
+    "source_window": null,
+    "duration_note": "Full 3.013 s source; preserve natural decay",
+    "pre_mix_peak_dbfs": -25,
+    "action": "Distribution shimmer decays naturally underneath “across my socials.”"
+  },
+  {
+    "file": "cta-notification.mp3",
+    "original_filename": "ES_User Interface, Alert, Notification, Message, Text 01 - Epidemic Sound.mp3",
+    "edit_start": 20.02,
+    "final_start": 19.54,
+    "source_window": 0.64,
+    "duration_note": "",
+    "pre_mix_peak_dbfs": -23,
+    "action": "VIDEO title"
+  }
+]

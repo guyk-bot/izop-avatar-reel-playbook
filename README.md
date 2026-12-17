@@ -1,0 +1,17 @@
+# iZop Avatar Reel Playbook
+
+Internal production handoff for short avatar Reels built with iZop, MAGI-2, and ChatGPT or Codex.
+
+**Start here.** Open [the finished Reel](episodes/001-solo-creator/video/final-reel.mp4), read [the production workflow](workflow/README.md), and use [the start prompt](prompt-templates/README.md) in your AI chat. If the chat cannot open the private repo directly, clone it through GitHub Desktop or Git, then open that folder in the chat.
+
+| Area | What you will find |
+| --- | --- |
+| [AGENTS.md](AGENTS.md) | Standing instructions for an AI chat |
+| [Workflow](workflow/README.md) | Reference prep, rendering, editing, audio, and handoff |
+| [Prompt templates](prompt-templates/README.md) | Copy/paste kickoff, MAGI-2, and editing prompts |
+| [Quality checks](qa/README.md) | Acceptance checks and fixes for known failure modes |
+| [Episode 001](episodes/001-solo-creator/README.md) | Exact prompts, final video, sources, captions, and sound timing |
+| [New episode template](episodes/_template/README.md) | Start a new folder for each Reel and keep the example intact |
+| [Rebuild tools](tools/README.md) | Portable local build for the included episode |
+
+Use the collaborator's own approved avatar and voice. Only the first two seconds of the hook should change by default. Episode 001 uses Guy's likeness and audio as an internal example. Keep this material inside the approved team. Check the music and effects permitted for any channel before publishing a new edit.

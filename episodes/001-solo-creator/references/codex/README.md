@@ -1,0 +1,3 @@
+# Clean Codex plates
+
+These PNG crops come from the user's supplied Codex screenshots and are the exact visual inputs used in the edit. `home` is the opening screen; `plugin` is the plugins list crop; `search_result` shows iZop only; `detail` is its entry; `chat` is the composer; `chip` is the inline tag. The program crops out the remaining device strip at placement, changes the button to **Install**, animates the cursor, types the query, and sends the simulated prompt. The original screenshots containing chat lists and other plugins are not required for a portable rebuild. Capture fresh approved crops if the filmed application UI changes.
