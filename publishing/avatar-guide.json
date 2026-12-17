@@ -1,0 +1,17 @@
+{
+  "campaign": "Guy Kogen avatar Reel guide",
+  "brand": "Guy kogen",
+  "expected_accounts": {
+    "INSTAGRAM": "guy__kogen",
+    "FACEBOOK": "Guy kogen"
+  },
+  "guide_title": "How to Make an AI Avatar Reel in iZop and Schedule It From ChatGPT",
+  "guide_url": "https://www.izop.ai/blog/ai-avatar-reel-chatgpt-guide",
+  "comment_keyword": "VIDEO",
+  "match": "whole_word",
+  "publish_state": "draft_until_approved",
+  "cta_first_line": {
+    "INSTAGRAM": "Comment VIDEO and I’ll DM you the full guide.",
+    "FACEBOOK": "Comment VIDEO and I’ll send you the article in Messenger."
+  }
+}
