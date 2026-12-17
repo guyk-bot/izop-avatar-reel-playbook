@@ -1,15 +1,16 @@
-# Copy this into the other computer’s ChatGPT or Codex session
+# Copy this into the other creator’s ChatGPT or Codex session
 
-Attach the finished MP4 and this repository’s [campaign settings](avatar-guide.json) when the chat can’t read the private repo. Replace the bracketed items.
+Attach the finished MP4 and provide the creator’s brand, Instagram handle, and Facebook Page. Use the creator’s connected accounts in the authorized iZop workspace.
 
 ```text
-Read AGENTS.md, publishing/README.md, and publishing/avatar-guide.json from the iZop Avatar Reel Playbook. Use my finished Reel [attach the exact MP4 or give its exact iZop Library name] and the destinations [list the requested platforms, including Instagram and Facebook].
+Use the attached finished Reel [or exact iZop Library video]. The post should go to my Instagram @[handle] and Facebook Page [page name] under the iZop brand [brand]. List the connected accounts first and confirm that the destinations are mine.
 
-Use the connected iZop workspace. Verify the Guy kogen brand and the exact accounts for this post, especially Instagram @guy__kogen and Facebook Guy kogen. Create or reuse one unpublished Composer draft for the exact Reel. Attach the video and prepare distinct captions where useful. Put “Comment VIDEO” on the first line of both the Instagram and Facebook captions.
-
-As the authorized workspace owner, save the existing comment-to-guide DM automation on that same draft. Use VIDEO as the whole-word trigger, on Instagram and Facebook only. Send this exact public guide:
+Create or reuse one unpublished Composer draft with the video attached and put “Comment VIDEO” first on both captions. Save the existing iZop comment-to-guide automation on that draft. For comments containing the whole word VIDEO, have the account that posted the Reel do both of these:
+1. Reply publicly under the comment with the existing style, such as “Check your DMs, tap the button inside.”
+2. Send a private guide-access DM from the same account. Use the existing follow-check flow and this exact article:
 https://www.izop.ai/blog/ai-avatar-reel-chatgpt-guide
-Guide title: How to Make an AI Avatar Reel in iZop and Schedule It From ChatGPT
 
-Verify that the guide is publicly accessible and that iZop saved the automation on the draft with both destinations, the keyword, and the exact link. Show the actual video preview, all captions, and thumbnail controls where supported. Keep the post in draft until I approve the separate publish or schedule review. If this account can prepare posts but cannot save the automation, tell me and keep the same draft for the owner to finish.
+Check that the article opens and verify the saved automation on both destinations. Show me the video, captions, and thumbnail controls. Keep it in draft until approved. If guide automation is unavailable for this iZop workspace, tell me and leave the draft pending. Do not switch the publishing destinations to someone else’s profiles.
 ```
+
+The existing iZop guide automation used for Guy’s Reel is restricted to his owner workspace. The creator’s social accounts can be the senders when they’re authorized and connected to their designated brand in that workspace. A separate iZop login does not inherit that automation.

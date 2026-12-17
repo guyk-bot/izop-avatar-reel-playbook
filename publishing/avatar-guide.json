@@ -1,10 +1,5 @@
 {
-  "campaign": "Guy Kogen avatar Reel guide",
-  "brand": "Guy kogen",
-  "expected_accounts": {
-    "INSTAGRAM": "guy__kogen",
-    "FACEBOOK": "Guy kogen"
-  },
+  "campaign": "Avatar Reel guide delivery",
   "guide_title": "How to Make an AI Avatar Reel in iZop and Schedule It From ChatGPT",
   "guide_url": "https://www.izop.ai/blog/ai-avatar-reel-chatgpt-guide",
   "comment_keyword": "VIDEO",
@@ -13,5 +8,11 @@
   "cta_first_line": {
     "INSTAGRAM": "Comment VIDEO and I’ll DM you the full guide.",
     "FACEBOOK": "Comment VIDEO and I’ll send you the article in Messenger."
-  }
+  },
+  "sender_selection": "Use the publishing creator's connected Instagram professional account and Facebook Page in their designated brand.",
+  "required_actions": [
+    "public_reply_to_matching_comment",
+    "send_guide_by_dm_with_existing_follow_check"
+  ],
+  "availability": "The existing native iZop guide flow is restricted to Guy Kogen's iZop owner workspace. The creator's social destinations may differ from Guy's."
 }
