@@ -85,7 +85,7 @@ Open with a short, compelling line or description and include the direct public 
 ## Before publishing
 
 1. Prepare the platform-specific copy for the episode handoff. When saving a draft, use the correct avatar brand, the selected accounts, one shared Reel and the separate captions. Verify the saved text, first lines, title, guide route or direct URL and count of five hashtags on each selected platform.
-2. For Instagram and Facebook, confirm the matching whole-word comment keyword, public guide URL and existing public-reply and follow-check DM flow on the exact saved draft. The publishing account must be the sender. Follow the [publishing handoff](README.md) for verification.
+2. For Instagram and Facebook, confirm the CTA keyword, all-comments rule (`matchAnyComment: true`), public guide URL and existing public-reply and follow-check DM flow on the exact saved draft. The publishing account must be the sender. Follow the [publishing handoff](README.md) for verification.
 3. Open one combined iZop preview covering all six requested platforms, showing the saved copy and video. Keep the draft pending until the owner approves publishing or scheduling.
 4. After authorized publication, verify the public reply and guide-access DM from a separate eligible account on each Meta destination before marking delivery tested.
 

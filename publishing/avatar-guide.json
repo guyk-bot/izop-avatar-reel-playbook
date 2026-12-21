@@ -3,7 +3,8 @@
   "guide_title": "How to Make an AI Avatar Reel in iZop and Schedule It From ChatGPT",
   "guide_url": "https://www.izop.ai/blog/ai-avatar-reel-chatgpt-guide",
   "comment_keyword": "VIDEO",
-  "match": "whole_word",
+  "match": "all_comments",
+  "matchAnyComment": true,
   "publish_state": "draft_until_approved",
   "cta_first_line": {
     "INSTAGRAM": "Comment VIDEO and I’ll DM you the full guide.",
@@ -14,7 +15,7 @@
   },
   "sender_selection": "Use the publishing creator's connected Instagram professional account and Facebook Page in their designated brand.",
   "required_actions": [
-    "public_reply_to_matching_comment",
+    "public_reply_to_eligible_top_level_comment",
     "send_guide_by_dm_with_existing_follow_check"
   ],
   "availability": "The existing native iZop guide flow is restricted to Guy Kogen's iZop owner workspace. The creator's social destinations may differ from Guy's.",

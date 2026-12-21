@@ -13,7 +13,7 @@ Copy into each new episode's working folder. Fill in facts returned by iZop and 
 - Exact public HTTPS URL:
 - Signed-out guide check (date, HTTP result, article title, mobile):
 - Tool `set_comment_guide_automation` save result / `verified: true` and correct Meta destinations:
-- Rule matches keyword, title, URL, `content_guide`, `matchAnyComment: false`, `hideKeywordComments: false`:
+- Rule matches keyword, title, URL, `content_guide`, `matchAnyComment: true`, `hideKeywordComments: false`:
 - Combined preview reviewed, actual media and covers checked, approval:
 - Overall status: `configured_draft` / `published_pending_test` / `active_tested` / `failed_needs_repair`
 
@@ -22,7 +22,7 @@ Copy into each new episode's working folder. Fill in facts returned by iZop and 
 | iZop target POSTED and linked to real media | Pending | Pending |
 | Exact live post permalink | | |
 | Test date and approved secondary tester alias | | |
-| Whole-word top-level keyword comment | Pending | Pending |
+| Top-level comment (any wording) | Pending | Pending |
 | Public reply from publishing creator | Pending | Pending |
 | Private message from same creator's account/Page | Pending | Pending |
 | Access button or supported plain-link fallback | Pending | Pending |
@@ -31,7 +31,7 @@ Copy into each new episode's working folder. Fill in facts returned by iZop and 
 | Follow confirmation tap → guide (actual elapsed seconds) | | |
 | Final received guide link equals approved destination | Pending | Pending |
 | Opened intended article in social in-app browser | Pending | Pending |
-| Optional fresh tester / nonmatching / duplicate check | | |
+| Fresh tester typo/unrelated comment and duplicate prevention | | |
 | Outcome (pass / pending / failed / not requested) | Pending | Pending |
 | Redacted evidence and failure details / next authorized repair | | |
 

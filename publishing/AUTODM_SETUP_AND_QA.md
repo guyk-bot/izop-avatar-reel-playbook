@@ -23,7 +23,7 @@ The approved Solo Creator campaign values are:
 
 The URL above returned HTTP 200 with the expected article title in an unauthenticated check on 2026-12-21. Recheck at the time of every new post. For a new resource, submit the exact approved public HTTPS URL, including any necessary query parameters. If iZop normalizes the URL, confirm the returned destination still opens the intended guide. The current connector accepts public HTTPS destinations, including iZop blog articles and Resources pages. Open the link in a signed-out/private browser, verify the actual expected title and content, and check it loads on a phone. A redirect is acceptable if it lands on the intended public guide. Resolve 404s, private permissions, login redirects and wrong content before proceeding. The connector stores the link and does not fetch it to test the destination.
 
-Use the exact agreed keyword in the spoken CTA and both Meta captions. Keep it a distinctive word. The connector supports 2–32 letters, digits or underscores, and uppercases it on save. The usual `VIDEO` rule is case-insensitive and matches whole words, e.g. `video!` or `Send me the VIDEO`, but not `videos` or `videography`. Keep the same title and link unless the creator approves a different guide. Review the [caption guidelines](CAPTION_GUIDELINES.md) for all requested platforms.
+Use the exact agreed keyword in the spoken CTA and both Meta captions. Keep it a distinctive word. The connector supports 2–32 letters, digits or underscores, and uppercases it on save. Set `matchAnyComment: true` for guide campaigns. The CTA keyword remains useful in the Reel and caption, and any eligible top-level comment triggers the same guide flow, including typos, unrelated words and emoji. Use keyword-only matching only when explicitly requested. Keep the same title and link unless the creator approves a different guide. Review the [caption guidelines](CAPTION_GUIDELINES.md) for all requested platforms.
 
 ## 3. Save exactly one draft with its automation before publication
 
@@ -35,6 +35,7 @@ Use the exact agreed keyword in the spoken CTA and both Meta captions. Keep it a
   "brandId": "<resolved brand ID>",
   "postId": "<exact existing Composer draft ID>",
   "keyword": "VIDEO",
+  "matchAnyComment": true,
   "title": "How to Make an AI Avatar Reel in iZop and Schedule It From ChatGPT",
   "guideUrl": "https://www.izop.ai/blog/ai-avatar-reel-chatgpt-guide",
   "confirm": true
@@ -47,7 +48,7 @@ Use the exact agreed keyword in the spoken CTA and both Meta captions. Keep it a
 {
   "offerKind": "content_guide",
   "keywords": ["VIDEO"],
-  "matchAnyComment": false,
+  "matchAnyComment": true,
   "guideUrl": "https://www.izop.ai/blog/ai-avatar-reel-chatgpt-guide",
   "title": "How to Make an AI Avatar Reel in iZop and Schedule It From ChatGPT",
   "hideKeywordComments": false
@@ -64,7 +65,7 @@ Publish using iZop so the media can be linked to the saved post. Uploads made ma
 
 Use `preview_draft_post` with `postId: "post-status:<postId>"` to inspect the same saved post after approved publication. Confirm the Instagram and Facebook entries are `POSTED`, their handles/Page names match, each has a working public permalink, and iZop is linked to that actual platform post. If status is pending or failed, keep the automation unverified. Never create a duplicate post as a retry. Record each live permalink for QA.
 
-Test using an eligible real secondary account with permission to participate in the test. Test on the published post, using a new top-level public comment containing `VIDEO`. Use a personal tester account rather than a Page or the account which published the Reel. Avoid repeatedly commenting as the same tester. Both the public reply and the private guide are sent by the publishing creator's connected account. The server chooses an appropriate acknowledgement from its existing variations, so the exact wording may differ.
+Test using an eligible real secondary account with permission to participate in the test. Test on the published post, using a new top-level public comment, such as `VIDEO` or an unrelated comment. Use a personal tester account rather than a Page or the account which published the Reel. Avoid repeatedly commenting as the same tester. Both the public reply and the private guide are sent by the publishing creator's connected account. The server chooses an appropriate acknowledgement from its existing variations, so the exact wording may differ.
 
 ### Instagram
 
@@ -81,7 +82,7 @@ Test using an eligible real secondary account with permission to participate in 
 
 ### Additional checks
 
-- If testing with a second authorized account, use a non-matching top-level comment such as `videos` on the `VIDEO` campaign to check that it does not trigger. The publishing account's own comments and nested replies are excluded by the current flow. A positive case and a non-matching case are enough to confirm matching behavior.
+- Use a fresh authorized tester to leave a typo such as `vide`, an unrelated comment or an emoji. Verify the same public reply and guide DM. The publishing account's own comments and nested replies are excluded. The delivery is deduplicated per viewer and post; use different testers to verify different wording, and check that repeat comments do not resend the guide.
 - A viewer is eligible for one guide delivery per platform post. A repeated keyword by the same viewer on that same post is not a fresh delivery test. Use another eligible tester for a clean retest. The same viewer may request a different guide on a different post.
 - The intended experience is an immediate response to every access/follow button tap. iZop's live Meta webhook handles both supported postback formats and a uniquely matched button-title message, ahead of ordinary Inbox refresh or background scanning. The fallback worker retries delivery if a live request fails. Time the tap-to-response steps on both platforms. A reply that consistently takes tens of seconds or minutes suggests the fallback path or a provider delay and needs investigation, even if the guide eventually arrives. The operator can look for `[webhooks/meta] offer tap` in production runtime logs and compare `eventAgeMs`, `elapsedMs`, and `result` (`follow` or `sent`). Do not mark the latency check passed on fallback-only delivery. No automated comment or DM should be manually sent by the AI chat as a substitute for this live test.
 
@@ -111,5 +112,5 @@ Use `configured_draft` after the saved automation has been verified, `published_
 ## Copy-ready instruction for a new chat
 
 ```text
-Read this AutoDM runbook and the campaign's saved guide values. Use @iZop in the intended workspace. Resolve my own Instagram professional account and Facebook Page with list_connected_accounts; use the same existing Reel draft and exact video if one exists. Confirm these are the publishing creator's accounts. Put the agreed whole-word keyword first in both Meta captions. Verify that the actual guide URL opens publicly with the expected title. Have the eligible owner call set_comment_guide_automation on that exact DRAFT and verify the saved rule and both platforms. Show one combined publishing preview with the real video, captions and covers; wait for my publishing approval. After approved publication, inspect post-status for both destinations and record the live permalinks. Guide me or an authorized secondary tester through the actual public-comment, private-access, follow, and opened-guide checks on Instagram and Facebook separately. Record every result in the delivery QA template. Keep the test status pending until the real guide opens from the actual private message on both platforms. If anything fails, diagnose the same post and hand off any account-access problem to the owner. Never publish a duplicate or claim delivery from only a saved draft or public acknowledgement.
+Read this AutoDM runbook and the campaign's saved guide values. Use @iZop in the intended workspace. Resolve my own Instagram professional account and Facebook Page with list_connected_accounts; use the same existing Reel draft and exact video if one exists. Confirm these are the publishing creator's accounts. Put the agreed CTA keyword first in both Meta captions and enable `matchAnyComment: true`. Verify that the actual guide URL opens publicly with the expected title. Have the eligible owner call set_comment_guide_automation on that exact DRAFT and verify the saved rule has `matchAnyComment: true` and both platforms. Show one combined publishing preview with the real video, captions and covers; wait for my publishing approval. After approved publication, inspect post-status for both destinations and record the live permalinks. Guide me or an authorized secondary tester through the actual public-comment, private-access, follow, and opened-guide checks on Instagram and Facebook separately. Record every result in the delivery QA template. Keep the test status pending until the real guide opens from the actual private message on both platforms. If anything fails, diagnose the same post and hand off any account-access problem to the owner. Never publish a duplicate or claim delivery from only a saved draft or public acknowledgement.
 ```
