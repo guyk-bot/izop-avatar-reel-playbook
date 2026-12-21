@@ -8,6 +8,7 @@ Internal production handoff for short avatar Reels built with iZop, MAGI-2, and 
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | Standing instructions for an AI chat |
 | [Workflow](workflow/README.md) | Reference prep, rendering, editing, audio, and handoff |
+| [Social caption guidelines](publishing/CAPTION_GUIDELINES.md) | Required platform-specific copy for every new avatar Reel |
 | [Publish from another computer](publishing/README.md) | Set up public replies and guide DMs from the creator’s own Instagram profile and Facebook Page |
 | [Prompt templates](prompt-templates/README.md) | Copy/paste kickoff, MAGI-2, and editing prompts |
 | [Quality checks](qa/README.md) | Acceptance checks and fixes for known failure modes |

@@ -5,6 +5,7 @@
 - **Avatar / reference set:** [approved owner and files]
 - **Voice / delivery:** [approved source, settings, pronunciation]
 - **CTA and allowed channels:** [fill]
+- **Platform-specific social copy:** [Instagram, Facebook, TikTok, YouTube title and description, X, Threads; exact first lines, guide route or URL, and five hashtags each]. Follow the [caption guidelines](../../publishing/CAPTION_GUIDELINES.md).
 - **Guide DM automation, if used:** [saved draft, exact keyword, public link checked, Instagram/Facebook verified]. For this Reel campaign use [the publishing handoff](../../publishing/README.md).
 - **Model and quote:** [current model, settings, approved exact quote]
 - **Final timeline:** [cue timestamps and any timing edits]

@@ -5,9 +5,9 @@ Replace the bracketed fields with episode assets. The goal is an authorized vari
 ## Start a new episode in another chat
 
 ```text
-Read AGENTS.md, workflow/README.md, qa/README.md and the full Episode 001 example in this repository. Open its finished Reel with audio. Use the same production structure to make a new episode in episodes/[NNN-slug]. I supply the hook for the first two seconds:
+Read AGENTS.md, workflow/README.md, qa/README.md, publishing/CAPTION_GUIDELINES.md and the full Episode 001 example in this repository. Open its finished Reel with audio. Use the same production structure to make a new episode in episodes/[NNN-slug]. I supply the hook for the first two seconds:
 [HOOK AND ANY VISUAL DIRECTION]
-Use my saved avatar [AVATAR] and the matching identity stills, voice guide [RECORDING], and CTA [CTA]. Keep the rest of the example structure unless I specify a change. Identify the actual assets before preparing a generation quote. Show the dialogue and exact camera direction alongside the inputs and price when approval is required. Use the approved take to edit and export, then document the final times, audio sources, and any intentional changes in the new episode folder.
+Use my saved avatar [AVATAR] and the matching identity stills, voice guide [RECORDING], and CTA [CTA]. Keep the rest of the example structure unless I specify a change. Identify the actual assets before preparing a generation quote. Show the dialogue and exact camera direction alongside the inputs and price when approval is required. Use the approved take to edit and export, then document the final times, audio sources, and any intentional changes in the new episode folder. Prepare the English social copy for all six avatar platforms using publishing/CAPTION_GUIDELINES.md, with the platform-specific first lines, guide access and exactly five hashtags. Include the copy in the episode handoff. If preparing a publishing draft, verify the captions and Meta automation and show one combined preview before approval.
 ```
 
 ## Voice direction

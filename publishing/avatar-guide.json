@@ -7,12 +7,20 @@
   "publish_state": "draft_until_approved",
   "cta_first_line": {
     "INSTAGRAM": "Comment VIDEO and I’ll DM you the full guide.",
-    "FACEBOOK": "Comment VIDEO and I’ll send you the article in Messenger."
+    "FACEBOOK": "Comment VIDEO and I’ll send you the full guide in Messenger.",
+    "TIKTOK": "Full guide → izop.ai → Resources → Blogs → Find “How to Make an AI Avatar Reel”",
+    "YOUTUBE": "Full guide → izop.ai → Resources → Blogs → Find “How to Make an AI Avatar Reel”",
+    "THREADS": "Full guide → izop.ai → Resources → Blogs → Find “How to Make an AI Avatar Reel”"
   },
   "sender_selection": "Use the publishing creator's connected Instagram professional account and Facebook Page in their designated brand.",
   "required_actions": [
     "public_reply_to_matching_comment",
     "send_guide_by_dm_with_existing_follow_check"
   ],
-  "availability": "The existing native iZop guide flow is restricted to Guy Kogen's iZop owner workspace. The creator's social destinations may differ from Guy's."
+  "availability": "The existing native iZop guide flow is restricted to Guy Kogen's iZop owner workspace. The creator's social destinations may differ from Guy's.",
+  "caption_guidelines": "publishing/CAPTION_GUIDELINES.md",
+  "hashtags_per_platform": 5,
+  "direct_guide_url_platforms": [
+    "TWITTER"
+  ]
 }
