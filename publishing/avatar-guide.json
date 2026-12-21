@@ -19,6 +19,8 @@
     "send_guide_by_dm_with_existing_follow_check"
   ],
   "availability": "The existing native iZop guide flow is restricted to Guy Kogen's iZop owner workspace. The creator's social destinations may differ from Guy's.",
+  "instant_delivery_guide": "publishing/INSTANT_AUTODM_OPERATIONS.md",
+  "per_account_delivery_test": "publishing/autodm-test-record.md",
   "caption_guidelines": "publishing/CAPTION_GUIDELINES.md",
   "hashtags_per_platform": 5,
   "direct_guide_url_platforms": [

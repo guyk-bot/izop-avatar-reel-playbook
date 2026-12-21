@@ -11,6 +11,7 @@ Internal production handoff for short avatar Reels built with iZop, MAGI-2, and 
 | [Social caption guidelines](publishing/CAPTION_GUIDELINES.md) | Required platform-specific copy for every new avatar Reel |
 | [Publish from another computer](publishing/README.md) | Set up public replies and guide DMs from the creator’s own Instagram profile and Facebook Page |
 | [AutoDM setup and QA](publishing/AUTODM_SETUP_AND_QA.md) | Connect iZop, save the exact guide automation, test both platforms, and record results with the [per-Reel checklist](publishing/autodm-test-record.md) |
+| [Instant AutoDM operations](publishing/INSTANT_AUTODM_OPERATIONS.md) | Multi-account onboarding, deployed webhook logic, latency diagnostics, and copy-ready chat prompt |
 | [Prompt templates](prompt-templates/README.md) | Copy/paste kickoff, MAGI-2, and editing prompts |
 | [Quality checks](qa/README.md) | Acceptance checks and fixes for known failure modes |
 | [Episode 001](episodes/001-solo-creator/README.md) | Exact prompts, final video, sources, captions, and sound timing |
