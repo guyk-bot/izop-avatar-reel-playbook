@@ -1,0 +1,22 @@
+{
+  "quotedSparksAtTheTime": 35,
+  "request": {
+    "brandId": "<your brandId>",
+    "avatarId": "<your avatarId>",
+    "modelId": "muse-video-2.0",
+    "workflow": "image-to-video",
+    "imageIds": [
+      "import-6756253c6c10c5cc389e7ce0b341e027"
+    ],
+    "sceneImageIds": [
+      "import-73ee6496f84a4a75b2d334ec7e9b0b46",
+      "import-f20cc3e7c06b97a304add365cf7e5eac"
+    ],
+    "useAvatarAudio": false,
+    "aspectRatio": "16:9",
+    "resolution": "720p",
+    "seconds": 4,
+    "consent": true,
+    "direction": "One continuous physical cinematic camera orbit and dolly shot. Start on the exact frontal medium close shot @Image1, same Guy, petrol-blue jacket, ivory knit, cream mascot perched on his left shoulder and warm city loft. Camera immediately accelerates in a curved horizontal arc around Guy, passing his three-quarter and side profile with close shoulder parallax; the actual open silver MacBook enters from the right as Guy turns toward it. Around 1.8s see the back of his shoulder and mascot with the laptop on the wood desk, matching @Image2. By 2.6s approach the laptop at its tilted diagonal angle, then physically glide rapidly forward to the display until nearly straight-on, filling frame as in @Image3. Smooth continuous orbit, strong depth parallax, natural lens motion blur during the swing, clear final computer display. The laptop display stays perfectly solid pure bright chroma green, with real black bezel and keyboard. No UI, lettering, logos, screen animation, cuts, speech or music."
+  }
+}

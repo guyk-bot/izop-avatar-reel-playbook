@@ -1,0 +1,12 @@
+[
+  {
+    "file": "Images/Outfit - petrol suede jacket and ivory knit.png",
+    "method": "Built-in ChatGPT image generation",
+    "prompt": "Create a single square photorealistic premium menswear product reference photograph for an AI outfit reference picker. Match the two garments from the supplied image: the dark petrol-blue/teal suede-textured collared jacket/overshirt, open in front over the ivory ribbed fine-knit crew-neck shirt. Show the outfit arranged neatly on an invisible zero-body ghost mannequin or hanger-like form, entire shoulders, sleeves, body and hems visible, true color and fabric details, centered on a clean soft light-gray seamless studio background. The ivory shirt is visible underneath the jacket. No human, no face, no hands, no visible mannequin, no logos, no labels or other text, no extra clothing. Full outfit isolated and instantly identifiable at small thumbnail size."
+  },
+  {
+    "file": "Images/Location - empty evening loft.png",
+    "method": "Built-in ChatGPT image generation",
+    "prompt": "Generate a square photorealistic location reference image of the exact cinematic creative studio loft in the supplied reference, viewed straight on at seated camera height. Empty room, absolutely no people or characters. Walnut shelving on the left with warm shelf illumination, trailing green plants, large dark-framed floor-to-ceiling windows with blue dusk city skyline, a glowing amber globe lamp on a slender tripod and a caramel leather lounge chair to the right, cozy natural cinematic amber and cool blue light. Keep the same materials, geometry, mood and lighting as the source room. Show the space clearly with natural architectural perspective, no text, no logo, no person, no mannequin, no mascot, no screen. Intended as a room-only image in an AI reference picker, immediately recognizable even in thumbnail."
+  }
+]

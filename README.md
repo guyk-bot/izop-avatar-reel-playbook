@@ -15,6 +15,7 @@ Internal production handoff for short avatar Reels built with iZop, MAGI-2, and 
 | [Prompt templates](prompt-templates/README.md) | Copy/paste kickoff, MAGI-2, and editing prompts |
 | [Quality checks](qa/README.md) | Acceptance checks and fixes for known failure modes |
 | [Episode 001](episodes/001-solo-creator/README.md) | Exact prompts, final video, sources, captions, and sound timing |
+| [Episode 002](episodes/002-muse-creator-transformation/README.md) | Muse Video 2 split-screen transformation: final Reel, sources, [reproduction steps](episodes/002-muse-creator-transformation/REPRODUCE.md) |
 | [New episode template](episodes/_template/README.md) | Start a new folder for each Reel and keep the example intact |
 | [Rebuild tools](tools/README.md) | Portable local build for the included episode |
 

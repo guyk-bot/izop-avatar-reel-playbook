@@ -1,0 +1,26 @@
+{
+  "quotedSparksAtTheTime": 189,
+  "request": {
+    "brandId": "<your brandId>",
+    "avatarId": "<your avatarId>",
+    "modelId": "muse-video-2.0",
+    "workflow": "video-to-video",
+    "sourceVideoId": "import-dfb9baf9246e2494672848fa7995e960",
+    "imageIds": [
+      "import-f85e8fc732ebb126a175a6fae78e3dea"
+    ],
+    "sceneImageIds": [
+      "import-6a3429e2b01b61a8fec2379ba95594c0",
+      "import-53981465cec37c911152d0f5d77b267d",
+      "import-cc2f7fbd80e1633c08369ef86568b220",
+      "import-259b91877ca061ab76f000711ca9f0a8",
+      "import-1033c9a3d9eef23f9a1c7a8a3fcf9e7a"
+    ],
+    "useAvatarAudio": false,
+    "aspectRatio": "16:9",
+    "resolution": "720p",
+    "seconds": 11,
+    "consent": true,
+    "direction": "Restyle @Video1 as a photoreal cinematic before/after showcase. CLEAN footage with all existing words, captions, title boxes and graphics erased. Preserve Guy's exact face from @Image1, teeth, haircut, eye color, mouth positions, gestures, gaze and every frame's speech timing from @Video1. Match-cut on the spoken answers: 0–1.24s original; at 1.24s tidy room @Image2; at 3.02s petrol suede jacket over ivory knit @Image3; at 4.66s cinematic light @Image4; at 6.25s loft @Image5. At 6.55s the small cream plush friend in @Image5 springs in from frame right, lands softly on his left shoulder by 7.25s, Guy briefly glances then returns to camera. Hard cut at 8s to the matching loft and shoulder mascot for the final CTA, mascot cheerfully waves goodbye as in @Image6. Same presenter and smooth natural expressions. Keep his hands visible. No extra text, no subtitles, no logos, no music. Keep the audio from @Video1 unchanged."
+  }
+}

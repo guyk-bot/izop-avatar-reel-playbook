@@ -1,0 +1,507 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 82,
+    "sha256": "09d80b74b005bbc31f3423a8d89f25204e041e5a88129cd9150ed563e987dff8"
+  },
+  {
+    "path": "audio/final-mix.wav",
+    "bytes": 4056044,
+    "sha256": "e88b6ceb7fe96362a5712170993f5784caf4b188c9c7797da3b059bf8e55172d"
+  },
+  {
+    "path": "audio/library/Music/ES_A Journalist's Dream - Out To The World.mp3",
+    "bytes": 8062713,
+    "sha256": "44a91cebf21b8e75928ba4f84b107c801acbeec36a018b4813cca05abc3ca4e5"
+  },
+  {
+    "path": "audio/library/provenance.json",
+    "bytes": 8258,
+    "sha256": "45ed1e728733b1274b05a0d59c5aa5dbbaa09dbde3527a9116be489fc8f3e4e0"
+  },
+  {
+    "path": "audio/library/README.md",
+    "bytes": 558,
+    "sha256": "45b8f379a77f6869f083e61913cc38e968a6e0c8358c0fe52f4cf8a2225bce23"
+  },
+  {
+    "path": "audio/library/Sound effects/Click Tap Pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.mp3",
+    "bytes": 11675,
+    "sha256": "17f5ba507f36fa6559e638da559cfd21db0f72dc7bb994f87f450c89b8ef52bc"
+  },
+  {
+    "path": "audio/library/Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+    "bytes": 8027,
+    "sha256": "364430b1dc8c530073ed058f0105c1cae9262d43d67675bd4617b9ad744c9fd5"
+  },
+  {
+    "path": "audio/library/Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Mouse, Wireless, Small, Clicks, Multiple - Epidemic Sound.mp3",
+    "bytes": 89297,
+    "sha256": "f5076300e92050448dabb08728b62929eff8e6e1d03227a110fac13aa2e20192"
+  },
+  {
+    "path": "audio/library/Sound effects/Click Tap Pop/ES_User Interface, Click, Button Press Click, Tap, Video Game, Main Menu, Select, Positive 03 - Epidemic Sound.mp3",
+    "bytes": 12510,
+    "sha256": "e781e52421f3093b424145d056918468247b0f88ec8bd0cef306659d2dbc8419"
+  },
+  {
+    "path": "audio/library/Sound effects/Click Tap Pop/ES_User Interface, Click, Button Press Click, Tap, Video Game, Main Menu, Select, Positive 05 - Epidemic Sound.mp3",
+    "bytes": 9054,
+    "sha256": "d30f8e08e79c8248cd027795eee3306a9c27b21283352c2a7fd34c50a0a2a5ec"
+  },
+  {
+    "path": "audio/library/Sound effects/Click Tap Pop/ES_User Interface, Click, Sci Fi Games, UI Menu, Very Short, Open 11 - Epidemic Sound.mp3",
+    "bytes": 20549,
+    "sha256": "470517de8a3f20df4dc73008c9f038be607008a469fc58b801a4c4dc955df6a5"
+  },
+  {
+    "path": "audio/library/Sound effects/Click Tap Pop/ES_User Interface, Click, Sci Fi Games, UI Menu, Very Short, Open 16 - Epidemic Sound.mp3",
+    "bytes": 21749,
+    "sha256": "54ad7a5217ac0329757d064d0c6bf6e0326ac6c73cd121f98ffa7ea05b0b0c20"
+  },
+  {
+    "path": "audio/library/Sound effects/iZop Team/ES_Games, Video, Positive, Shimmer, Bright - Epidemic Sound.mp3",
+    "bytes": 102003,
+    "sha256": "bdf2bd03708bd9cdd7bf9e2e13d1db3626def80ec11db27ef2e846d2196cecbd"
+  },
+  {
+    "path": "audio/library/Sound effects/iZop Team/ES_User Interface, Alert, Tonal, Digital Button Confirm - Epidemic Sound.mp3",
+    "bytes": 14848,
+    "sha256": "8cbafcffe82e6a22351592631df333e044373a8a426bc1d6cf585f395be6a16f"
+  },
+  {
+    "path": "audio/library/Sound effects/Risers/ES_Designed, Riser, Transition, Fast, Short, Clean 01 - Epidemic Sound.mp3",
+    "bytes": 106886,
+    "sha256": "de7acad95613765bf43d7daa297b480ec8d844c10c76a901720c83ee47d8ceb5"
+  },
+  {
+    "path": "audio/library/Sound effects/Sound library/ES_Games, Video, Jump, Video Game Character, Meme Redesign - Epidemic Sound.mp3",
+    "bytes": 16507,
+    "sha256": "d87f91bba727e4e5d2f5cc17010dcc1356c06eb3107b7135a102d0a061bb6e6b"
+  },
+  {
+    "path": "audio/library/Sound effects/Sound library/ES_Scifi, Mechanism, Cybertech, Transformation Activation 01 - Epidemic Sound.mp3",
+    "bytes": 105081,
+    "sha256": "92f9ab00e03a249798e2c85a0d16410418bf9cbd3c12699d8bee8bee333cf717"
+  },
+  {
+    "path": "audio/library/Sound effects/Sound library/ES_User Interface, Alert, Buff, Achievement, Item Pick Up, Positive, Video Game - Epidemic Sound.mp3",
+    "bytes": 48136,
+    "sha256": "43c52b8910303689238feceb8cac69114d0f0a2d25c222ea8664b3ba662e2561"
+  },
+  {
+    "path": "audio/library/Sound effects/Sound library/ES_User Interface, Click, UI Buttons, Confirm, Light - Epidemic Sound.mp3",
+    "bytes": 26175,
+    "sha256": "e50e9258711d282c055f2f87e7653b4f8621b14267720520d6e250d8b206afdb"
+  },
+  {
+    "path": "audio/library/Sound effects/Sound library/ES_User Interface, Misc, Completions, Digital, Achievement - Epidemic Sound.mp3",
+    "bytes": 17469,
+    "sha256": "2e86803cecead29459a743ebdab1fe1db6499869ae9c6cdd8f681b7daad85a16"
+  },
+  {
+    "path": "audio/library/Sound effects/Whoosh Swoosh/ES_Swooshes, Whoosh, Designed, Generic, Air - Epidemic Sound.mp3",
+    "bytes": 15678,
+    "sha256": "6b45c04371843ded78346759c9b506eaf551aafa36fbf7e43c14ea09f570cd3f"
+  },
+  {
+    "path": "audio/library/Sound effects/Whoosh Swoosh/ES_Swooshes, Whoosh, Short, High Freq, Dry - Epidemic Sound.mp3",
+    "bytes": 93913,
+    "sha256": "b1ce8b753007d696d5e87c1b8cce236b22a24f9272955f140f8fac63ee3cc10e"
+  },
+  {
+    "path": "audio/library/Sound effects/Whoosh Swoosh/ES_Swooshes, Whoosh, Short, Mid Freq, Dry 01 - Epidemic Sound.mp3",
+    "bytes": 38129,
+    "sha256": "5c7ca99b0c6062d29c000bd447855b690babae248e93bfcfcd83d6fe44fc743c"
+  },
+  {
+    "path": "audio/library/Sound effects/Whoosh Swoosh/ES_Swooshes, Whoosh, Short, Mid Freq, Dry 02 - Epidemic Sound.mp3",
+    "bytes": 48353,
+    "sha256": "c58bbbc431161cc22a1cfe707320e5035edd8542e70bcc5a2aa4efeb3c56510e"
+  },
+  {
+    "path": "audio/library/Sound effects/Whoosh Swoosh/ES_Swooshes, Whoosh, Short, Mid Freq, Tonal - Epidemic Sound.mp3",
+    "bytes": 56378,
+    "sha256": "402116f3b7bff5fd79db5e0b3ca7bfbc85623044daae332c1b06b960e4519fbe"
+  },
+  {
+    "path": "audio/README.md",
+    "bytes": 14036,
+    "sha256": "4c63356684e21276478da157ad3ad461a3a2bc806d163cc52265122a296ee831"
+  },
+  {
+    "path": "audio/sound-cues.json",
+    "bytes": 16755,
+    "sha256": "c20f6a954ea8e7ad1fdf141ecad5cfc9c28281dcea64dc5d033a21ef0428fea9"
+  },
+  {
+    "path": "audio/voice/muse-generated-dialogue.wav",
+    "bytes": 1152078,
+    "sha256": "5f42acffa945e63b66788bc3e078d852e9784aa313b8f9902921b37c7813c9d7"
+  },
+  {
+    "path": "audio/voice/README.md",
+    "bytes": 444,
+    "sha256": "0933f6f5e28b673581fec691b5d81e499155496a8fab85f9801fb5d7c2fbd78f"
+  },
+  {
+    "path": "captions/final-captions.json",
+    "bytes": 3224,
+    "sha256": "44c9873c6e0b9c590e2e8bb05e665e944138edc104b116ab1e2b238d298ee85a"
+  },
+  {
+    "path": "captions/final-captions.srt",
+    "bytes": 940,
+    "sha256": "a968e1442ee4604fa2b2a5106c025875afb9582c050584379985b4c33619bb76"
+  },
+  {
+    "path": "captions/final-transcript.json",
+    "bytes": 596,
+    "sha256": "b30f1fb640d649299f29716bd456fdca27b1ca620ff8e986f67929033527e199"
+  },
+  {
+    "path": "captions/README.md",
+    "bytes": 1224,
+    "sha256": "7a02d1c409e73c3e68aefc93d3dbcd23b09749c3d118550ed69426b016346bb2"
+  },
+  {
+    "path": "NEW_CHAT_PROMPT.md",
+    "bytes": 1442,
+    "sha256": "8513872ab57b0e165b0a7a27bf950a619e147bc259d84ef4227a50a09f343f45"
+  },
+  {
+    "path": "prompts/01-base-master.json",
+    "bytes": 2210,
+    "sha256": "72580a76ea17f1d811364ff16634967a86c5de820e10f82f29e59fb14e940a26"
+  },
+  {
+    "path": "prompts/02-transformation.json",
+    "bytes": 1698,
+    "sha256": "d780ccf138d3167688df2a7dc98a254706d1f6ef4e0dd1714c98b97569e069b6"
+  },
+  {
+    "path": "prompts/03-laptop-orbit.json",
+    "bytes": 1552,
+    "sha256": "59934c8ad3f05d16ab004fe6c83bc1487ec40b9da1a31da7493e849bc40e77b6"
+  },
+  {
+    "path": "prompts/04-outfit-and-location-stills.json",
+    "bytes": 1881,
+    "sha256": "c474f2f2e2c6739aabffbbad8c0ad1e0fc52ae9daa0e98d8a558488bf1cd170a"
+  },
+  {
+    "path": "prompts/README.md",
+    "bytes": 8433,
+    "sha256": "08e0f46bda0fcd76b0e6053b6d3833c2658efd9d542bb2e70c6b29cf3f11b76c"
+  },
+  {
+    "path": "prompts/storyboard-image-prompt.txt",
+    "bytes": 5562,
+    "sha256": "0434a780612d85f8b935fd60a011c049c8f3ac2ca59b7a00130137d20f61489f"
+  },
+  {
+    "path": "publishing/campaign.json",
+    "bytes": 275,
+    "sha256": "ab7b4dc2e9e239991e0cccb0e6cffbd2aafc9f18b2ffac4f3a336d1c4f915e39"
+  },
+  {
+    "path": "publishing/README.md",
+    "bytes": 3625,
+    "sha256": "e7d5cf736c62a9f95e466cb47f7553bfd2e958814af70e1245182a4e4bb27e04"
+  },
+  {
+    "path": "qa/README.md",
+    "bytes": 1502,
+    "sha256": "fcc1c0c020705ba0c07a4006440b27192128030c04133a152b26364d03a55676"
+  },
+  {
+    "path": "README.md",
+    "bytes": 3202,
+    "sha256": "c3d37ec6e9b6a530dc9d7bf34cee3530514c271827e67110587b237dd3769c56"
+  },
+  {
+    "path": "references/laptop/green-screen-close.png",
+    "bytes": 602634,
+    "sha256": "3a3e0cefc5521a072f1c7ac39e8bc193287c48eb260945b21b7b3366a18a82c1"
+  },
+  {
+    "path": "references/laptop/green-screen-over-shoulder.png",
+    "bytes": 958595,
+    "sha256": "e12273d0285e09b92c6ebc3a499d4a3a5e84ceda06c9a5dde273ce9085e29638"
+  },
+  {
+    "path": "references/laptop/orbit-start-avatar.png",
+    "bytes": 723324,
+    "sha256": "6c635e7d5bdab3013d0125775711fd8ceef4f06b1797de59fe61e6b9c07c855b"
+  },
+  {
+    "path": "references/laptop/README.md",
+    "bytes": 388,
+    "sha256": "a79d997b450f5240552026d31d1464e45c01b9d91bc94405c851565c7440652f"
+  },
+  {
+    "path": "references/laptop/screen-replacement-plates.png",
+    "bytes": 1714209,
+    "sha256": "3241dc466a7aec5c72bd07e801107fb6bcd2079d56828103a1ee427f4649f9a9"
+  },
+  {
+    "path": "references/location-only.png",
+    "bytes": 2536965,
+    "sha256": "aaa03955a30132dc72b9e6a27e87c4eb3ba4fe535498fb539cd4bbe63cbf995c"
+  },
+  {
+    "path": "references/outfit-only.png",
+    "bytes": 2237361,
+    "sha256": "8b4f8cea8982b31747913795205e60067529be417c217b107d939faa19c2ce88"
+  },
+  {
+    "path": "references/README.md",
+    "bytes": 744,
+    "sha256": "bb750f437ccb3ed5b7f4a6e5f424d8bc9452da2689ec2f740ef667741ce572cd"
+  },
+  {
+    "path": "references/stills/01-base-video-framing.png",
+    "bytes": 302370,
+    "sha256": "d67088eee3e70bc8416eda25ce4780325831c7c7703fae88ac5a4920547cd1f6"
+  },
+  {
+    "path": "references/stills/01-base-wide.png",
+    "bytes": 494850,
+    "sha256": "940830da78922f7bfd00c1c01c42b3dd74c8e6ae094038321d6e30ddb9d10c9b"
+  },
+  {
+    "path": "references/stills/02-tidy-room.png",
+    "bytes": 498728,
+    "sha256": "3d47dc5f1b9caa8cac10bcc6a340398c925b8696c3c7303d359167b63be7bde1"
+  },
+  {
+    "path": "references/stills/03-petrol-jacket.png",
+    "bytes": 428356,
+    "sha256": "9efdfb7839666bbda63bd28d50a438fff3afe4858096f5bd2c38473b225f7352"
+  },
+  {
+    "path": "references/stills/04-lighting.png",
+    "bytes": 402490,
+    "sha256": "4a9e89ff302706d2cddaadb7c6550aeeaccc4c2b5a2a5819a04f5e2211ec9d10"
+  },
+  {
+    "path": "references/stills/05-loft.png",
+    "bytes": 393023,
+    "sha256": "ddef30e8c47838ad6453b4b0f40a3dee3639d135318d88c2e0c1fcad23f144d3"
+  },
+  {
+    "path": "references/stills/06-mascot-jump.png",
+    "bytes": 397983,
+    "sha256": "82032cfeb0773b9d6187a3f97e80253d9a3c2cd1837e462948ebf75ae5a3b7d2"
+  },
+  {
+    "path": "references/stills/07-mascot-shoulder.png",
+    "bytes": 374380,
+    "sha256": "3034f7799ab246c0233f4100f1e26db068283246690e40309a0f4e171f4d93ca"
+  },
+  {
+    "path": "references/stills/08-mascot-wave.png",
+    "bytes": 377031,
+    "sha256": "15a0d1c58e1cebfe099a71d762af9b77c19c9b34ec1be8ddca6d6109232d8fbd"
+  },
+  {
+    "path": "references/stills/README.md",
+    "bytes": 258,
+    "sha256": "cd165aa690f1ae7a22085d7a589341509cc865b6184600dfb0554ae698b75e92"
+  },
+  {
+    "path": "references/storyboard/approved-outfits-mascot.png",
+    "bytes": 2034944,
+    "sha256": "05b677437ef9145abfd182a99c19ee211c709c19ce01e7881dc0edf9967c321d"
+  },
+  {
+    "path": "references/storyboard/earlier-nine-panel.png",
+    "bytes": 2047507,
+    "sha256": "b502034f551685b13da2e63572781bd3dad1fdc4f53a33090d0962b3ba6da9a3"
+  },
+  {
+    "path": "references/storyboard/README.md",
+    "bytes": 269,
+    "sha256": "543d10a4c8ffd7d05d65fd848ddbc532b9fb49c800d92d15422392a77cb68169"
+  },
+  {
+    "path": "references/studio-ui/README.md",
+    "bytes": 518,
+    "sha256": "ef1641361b8f40ea67cbe0391e50703ef02764c4f632a8e77ffce77c31feeb16"
+  },
+  {
+    "path": "references/studio-ui/studio-clean-start.png",
+    "bytes": 578757,
+    "sha256": "b220065eaebe2d5489e0ffc690cceb1b8ec83620f32cc0d302a2869d1efbca2d"
+  },
+  {
+    "path": "references/studio-ui/studio-model-menu-hover.png",
+    "bytes": 572607,
+    "sha256": "b6646fa8cce7221fb8d7dc4ae9d394e80c5cfa54a612cd2d485f67fdfc31186b"
+  },
+  {
+    "path": "references/studio-ui/studio-model-menu.png",
+    "bytes": 572359,
+    "sha256": "4acce5e03b3a9500725380df2156da2cc1cd3a675533e43cd3faf560b7be1f40"
+  },
+  {
+    "path": "references/studio-ui/studio-model-selected.png",
+    "bytes": 594445,
+    "sha256": "b618b6163418b178991b284c055dd63ed0109ed75b508997a22de37effea3bb0"
+  },
+  {
+    "path": "references/studio-ui/studio-prompt-filled.png",
+    "bytes": 1296084,
+    "sha256": "605a6cdabb91123076c982948ccd3e4fdb90766b8a95a3242098c25f4e7c6231"
+  },
+  {
+    "path": "references/studio-ui/studio-reference-images.png",
+    "bytes": 1197804,
+    "sha256": "1cbf4472a4554a14d74ff5c52714fb6443175ecfe39d1906695d3ebbd3c49460"
+  },
+  {
+    "path": "render/fonts/lato/Lato-Black.ttf",
+    "bytes": 69500,
+    "sha256": "abf64cfa14645043a7c33f76435125f8b3de79c510adb938a1c16085518d4341"
+  },
+  {
+    "path": "render/fonts/lato/Lato-Regular.ttf",
+    "bytes": 75152,
+    "sha256": "e82542aed8293f49fc83c4aaea566b1f6b4fc7a9ab5da11e6fb9bc0973b5324b"
+  },
+  {
+    "path": "render/fonts/lato/OFL.txt",
+    "bytes": 4501,
+    "sha256": "9d6dc6a70c02d117ccda1b8cfdba612742a8d00609b33bd8207dee06cfbb097d"
+  },
+  {
+    "path": "render/fonts/README.md",
+    "bytes": 161,
+    "sha256": "dbe566d87f27dd53e192b2005ca456eda997412fc0452aea3bc3eb3d2b6322e9"
+  },
+  {
+    "path": "render/fonts/wendy-one/OFL.txt",
+    "bytes": 4493,
+    "sha256": "5da6212eeb0f464e8808e12cd3b60774243c2b6e9b8d00f9486535b955bf120a"
+  },
+  {
+    "path": "render/fonts/wendy-one/WendyOne-Regular.ttf",
+    "bytes": 21536,
+    "sha256": "a49f430ed666760a4f4dcb8fedb029eca9cf2cb4be3b03a80bb2e32cd349e41c"
+  },
+  {
+    "path": "render/paths.py",
+    "bytes": 1123,
+    "sha256": "111c623e9d79a8dcab6d2554184d450f5fe53cac8c2cd1d0c8715e37dd6932a2"
+  },
+  {
+    "path": "render/README.md",
+    "bytes": 903,
+    "sha256": "36a815f924a2acadb7d2d6f55c371133c2f796fb7e832ec32dd6a72248703ce0"
+  },
+  {
+    "path": "render/rebuild.py",
+    "bytes": 9161,
+    "sha256": "ee87ad54df66fba65d4d9853f9b5c754ae4179934c054d28d78b594efcf2ce12"
+  },
+  {
+    "path": "render/render_reel_v2.py",
+    "bytes": 9928,
+    "sha256": "07ce31c106062f8a547863f0985154e692f3b374264a36ec5fd27af4d7245581"
+  },
+  {
+    "path": "render/render_reel_v3.py",
+    "bytes": 5876,
+    "sha256": "6aaabfe49e8f6699782e4fb0cbfec078cb53b312e71d35b1c3f13b1d3d1398d9"
+  },
+  {
+    "path": "render/render_reel_v4.py",
+    "bytes": 2592,
+    "sha256": "639e799fbfd0beba7387466c4a3c34d42c078c2920b1a45d2bea737b0a3e9634"
+  },
+  {
+    "path": "render/render_reel_v5.py",
+    "bytes": 8422,
+    "sha256": "a8fc5d577a3d2a099f04e23148e01cbf88dd99f7057defecba28b40c730688a6"
+  },
+  {
+    "path": "render/render_reel_v7.py",
+    "bytes": 9308,
+    "sha256": "40e125ba9a48b6f03e450e147028690ef8cc2979b9a2b1d6e7ab729abc55d4e8"
+  },
+  {
+    "path": "render/replace_thumbnails.py",
+    "bytes": 1600,
+    "sha256": "30b89f18bbaf14413fa105a07cf8d6a1c523226f8e1843731eaadf0d66ca10ac"
+  },
+  {
+    "path": "render/requirements.txt",
+    "bytes": 74,
+    "sha256": "ad2267c1cbb33b58235820fa38f1ad2989b907955ac908162d923cd22348620c"
+  },
+  {
+    "path": "render/verify.py",
+    "bytes": 928,
+    "sha256": "7dbed20bd371244a2489efc58f0433595949a54a8550162665f9cc61a75b5939"
+  },
+  {
+    "path": "REPRODUCE.md",
+    "bytes": 4316,
+    "sha256": "da0df35ecd39bc7235f7168fb3918dafc8cdc0dd0f7f8e74d3970e5bf9e0b4b1"
+  },
+  {
+    "path": "video/final-reel.mp4",
+    "bytes": 8947008,
+    "sha256": "69e8a90dabcdff6aeb3e92c47fb1b22e5e9c82d23501aadb86bd9a1b571dcdec"
+  },
+  {
+    "path": "video/README.md",
+    "bytes": 162,
+    "sha256": "35c9a49d310c471430ffecf23daa4fd7665d316770c2a59e9e2b725ef3a881b5"
+  },
+  {
+    "path": "video/screenshots/final-frames.jpg",
+    "bytes": 399491,
+    "sha256": "f6a977e4abaa512a2a7b181361d168dd4d94f1cbf9760517f57b096f7777cb30"
+  },
+  {
+    "path": "video/screenshots/poster.jpg",
+    "bytes": 261071,
+    "sha256": "11012799a97891d411a3551c3a8734ace214421de7b3db62cce7a552bf02cd47"
+  },
+  {
+    "path": "video/screenshots/README.md",
+    "bytes": 238,
+    "sha256": "e76931d56a364756944095cae1349cf6f8994fddba095878cb51cbd9a86835c4"
+  },
+  {
+    "path": "video/screenshots/v8-typing-review.jpg",
+    "bytes": 417871,
+    "sha256": "1743173681d7e1a4888519ff5b3614d14eae16318f16683beab8a94b2df79296"
+  },
+  {
+    "path": "video/source/master.mp4",
+    "bytes": 15176633,
+    "sha256": "79a6822a74e5749e4a236fd79beac051ee04ea9da0331d441c550debc580a869"
+  },
+  {
+    "path": "video/source/orbit-green-screen.mp4",
+    "bytes": 4680804,
+    "sha256": "37f7ed7408191ac9de12563991c6656a472391c13b21bb2d7e9c18b18c3eaad3"
+  },
+  {
+    "path": "video/source/performance-reference-intro-cta.mp4",
+    "bytes": 1939190,
+    "sha256": "028dd1a6d25bc37dc6e7511f9734afd3d16bf3361365c24442c6211f0df91335"
+  },
+  {
+    "path": "video/source/README.md",
+    "bytes": 483,
+    "sha256": "017b758420d1bcb1f611d4b54175ca7c521982a90bfe9256471328dee480b3ad"
+  },
+  {
+    "path": "video/source/upper.mp4",
+    "bytes": 8688902,
+    "sha256": "7671b232f19d3b57ba4fabe8fa69aed800a738e852a288bb2ff847008daa870f"
+  }
+]

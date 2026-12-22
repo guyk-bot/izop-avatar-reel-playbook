@@ -1,0 +1,22 @@
+{
+  "quotedSparksAtTheTime": 206,
+  "request": {
+    "brandId": "<your brandId>",
+    "avatarId": "<your avatarId>",
+    "modelId": "muse-video-2.0",
+    "workflow": "text-to-video",
+    "imageIds": [
+      "import-aedfc709fbfd3f9eb86146ea3f876c10",
+      "import-f85e8fc732ebb126a175a6fae78e3dea",
+      "import-3793b2bb905ecc84d6785a81e3846509"
+    ],
+    "audioId": "007e4201-b428-4ac3-aff1-7f8545d21f17",
+    "useAvatarAudio": true,
+    "aspectRatio": "16:9",
+    "resolution": "720p",
+    "seconds": 24,
+    "consent": true,
+    "dialogue": "No charisma? Fixed. Boring outfit? Upgraded. No studio lighting? Fixed. Need a better set? Done. Here's how. Open iZop Studio, select Muse Video Two, add your photo, outfit and location. Paste your script and hit generate. Comment Muse and I'll send you the full guide.",
+    "direction": "Generate the continuous original presenter performance for a split-screen transformation tutorial. The slate-blue fitted T-shirt, ordinary home studio, seated chest-up centered framing and camera height of the approved reference are the setting throughout. The two close-up portraits are the exact identity, face, natural green-grey iris tone, real teeth, short current hairstyle. Guy speaks with the voice of @Audio1. Use its personal accent, cadence and inflection; calm but engaged, confident and spontaneous conversational energy with clear crisp emphasis on each problem and solution, easy natural speed, subtle smiles and believable hand gestures and head movements starting right away. Eyes engage the camera lens. Lock one medium camera on the seated presenter; the framing accommodates his hands and shoulders; do not crop the head. Keep the same clothing, face, room and camera setup during the entire performance. The four opening question-and-answer beats occupy approximately the first 8.4 seconds, the tutorial explanation from 8.4 to 20.9 seconds, the final CTA for the last 3.1 seconds. A natural rhythm is more important than exact subdivision; finish every word inside 24 seconds. Only the presenter speaks. Clean isolated natural close-miked dialogue, no music, no generated text, no captions, no edits, no second character."
+  }
+}
