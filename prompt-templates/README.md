@@ -1,5 +1,6 @@
 # Copy/paste prompts
 
+For a Muse Video 2 split-screen transformation, use [the Episode 002 new-presenter directions](../episodes/002-muse-creator-transformation/prompts/NEW_AVATAR_GENERATION.md). The prompts below apply to Episode 001 and single-presenter Reels.
 Replace the bracketed fields with episode assets. The goal is an authorized variation driven by the person's avatar and their supplied first two seconds.
 
 ## Start a new episode in another chat

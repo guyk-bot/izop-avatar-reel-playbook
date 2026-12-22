@@ -6,7 +6,11 @@
 
 The top half shows the transformation and the Studio walkthrough. The bottom half shows the base performance from the same take, with one dialogue track throughout.
 
-## Final timeline
+## Before generating a new presenter
+
+**Read [the new-presenter generation directions](prompts/NEW_AVATAR_GENERATION.md), [new-version workflow](REPRODUCE.md#b-make-your-own-version), and [mandatory sound reuse](audio/README.md#new-presenter-sound-effects) first.** Every new avatar needs its own approved base master, measured answer frames, separate fixed-look top clips and newly timed exact SFX. Base-panel wardrobe and timing are locked throughout.
+
+## Archived timeline (Guy’s existing V8)
 
 | Final time (s) | Top panel | Narration |
 | --- | --- | --- |
@@ -21,7 +25,7 @@ The top half shows the transformation and the Studio walkthrough. The bottom hal
 | 17.43–18.13 | Generate press and bounce | "…generate." |
 | 18.13–21.125 | Loft CTA, mascot waves | "Comment MUSE and I'll send you the full guide." |
 
-Transformation times are the requested cut points in the prompt; the other times come from the renderer.
+Transformation times are historical requested cut points; the model determined the actual visual onsets. The numbers are not new-generation instructions. In V8 the new jacket becomes visible around 3.1 s while the bottom stays in the blue shirt. The new workflow places the reveal on the new recording’s measured answer frame.
 
 ## Rules for reuse
 

@@ -10,7 +10,9 @@ Source: the V2 (master, transformation), V3 (orbit) and V4 (stills) production m
 
 Total quoted: 430. These are historical quotes, not current prices. No new video was generated for V4–V8.
 
-## 1. Base master
+**New avatar:** use [NEW_AVATAR_GENERATION.md](NEW_AVATAR_GENERATION.md) and the [new-version workflow](../REPRODUCE.md#b-make-your-own-version). The JSON files and directions below archive Guy’s original requests. Never reuse their fixed cue times or input asset IDs. The historical transformation prompt contains sequential scene changes; for a new take generate fixed-look top clips and cut on measured spoken answer frames.
+
+## 1. Archived base master
 
 | Setting | Value |
 | --- | --- |
@@ -34,7 +36,7 @@ No charisma? Fixed. Boring outfit? Upgraded. No studio lighting? Fixed. Need a b
 Generate the continuous original presenter performance for a split-screen transformation tutorial. The slate-blue fitted T-shirt, ordinary home studio, seated chest-up centered framing and camera height of the approved reference are the setting throughout. The two close-up portraits are the exact identity, face, natural green-grey iris tone, real teeth, short current hairstyle. Guy speaks with the voice of @Audio1. Use its personal accent, cadence and inflection; calm but engaged, confident and spontaneous conversational energy with clear crisp emphasis on each problem and solution, easy natural speed, subtle smiles and believable hand gestures and head movements starting right away. Eyes engage the camera lens. Lock one medium camera on the seated presenter; the framing accommodates his hands and shoulders; do not crop the head. Keep the same clothing, face, room and camera setup during the entire performance. The four opening question-and-answer beats occupy approximately the first 8.4 seconds, the tutorial explanation from 8.4 to 20.9 seconds, the final CTA for the last 3.1 seconds. A natural rhythm is more important than exact subdivision; finish every word inside 24 seconds. Only the presenter speaks. Clean isolated natural close-miked dialogue, no music, no generated text, no captions, no edits, no second character.
 ```
 
-## 2. Transformation
+## 2. Archived transformation (historical record only)
 
 | Setting | Value |
 | --- | --- |
@@ -52,7 +54,7 @@ Generate the continuous original presenter performance for a split-screen transf
 Restyle @Video1 as a photoreal cinematic before/after showcase. CLEAN footage with all existing words, captions, title boxes and graphics erased. Preserve Guy's exact face from @Image1, teeth, haircut, eye color, mouth positions, gestures, gaze and every frame's speech timing from @Video1. Match-cut on the spoken answers: 0–1.24s original; at 1.24s tidy room @Image2; at 3.02s petrol suede jacket over ivory knit @Image3; at 4.66s cinematic light @Image4; at 6.25s loft @Image5. At 6.55s the small cream plush friend in @Image5 springs in from frame right, lands softly on his left shoulder by 7.25s, Guy briefly glances then returns to camera. Hard cut at 8s to the matching loft and shoulder mascot for the final CTA, mascot cheerfully waves goodbye as in @Image6. Same presenter and smooth natural expressions. Keep his hands visible. No extra text, no subtitles, no logos, no music. Keep the audio from @Video1 unchanged.
 ```
 
-## 3. Laptop orbit
+## 3. Archived laptop orbit
 
 | Setting | Value |
 | --- | --- |

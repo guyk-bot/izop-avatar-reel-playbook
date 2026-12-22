@@ -19,25 +19,34 @@ Test on the production computer when packaged: the rebuilt `final-mix.wav` match
 
 ## B. Make your own version
 
-1. **Collect** your avatar or saved avatar name, identity photos (neutral, smile with teeth, three-quarter), your own voice recording or approved voice guide, the first two seconds of your hook, and the CTA if it changes.
-2. **Stills** (16:9): base framing, tidy room, new outfit, lighting, new location, and the optional mascot poses. Use [the stills](references/stills/) as composition examples only. Make separate [outfit-only](references/outfit-only.png) and [location-only](references/location-only.png) images with [the recorded prompts](prompts/README.md). Approve stills before any video render.
-3. **Quote, then generate the master** (24 s, 720p, 16:9) from [01-base-master](prompts/01-base-master.json) with your identity images and voice. Check the words, teeth, eyes and hands.
-4. **Cut the 11 s source** for the restyle: the opening transformation lines plus the CTA from your master. See [the example](video/source/performance-reference-intro-cta.mp4). The exact cut points used for that file were not recorded; transcribe your master and cut at sentence boundaries.
-5. **Quote, then restyle** with [02-transformation](prompts/02-transformation.json). Compare mouth movement phrase by phrase.
-6. **Quote, then generate the laptop orbit** (4 s) with [03-laptop-orbit](prompts/03-laptop-orbit.json). Keep the display solid green.
-7. **Capture your own Studio screens** in the six states under [studio-ui](references/studio-ui/), or swap the three thumbnails in the included ones with `render/replace_thumbnails.py`. Included screens show the original account's avatar in the header, so recapture for anything you publish. Remove history, sidebars and other private data.
-8. **Copy this whole folder** to `episodes/NNN-your-name/` and replace the files named in [render/paths.py](render/paths.py). Keep filenames, frame rate (24) and durations.
-9. **Retime to your voice.** These values are hard-coded to the original take:
+This is the authoritative procedure for a new avatar or new take. Section A reproduces Guy's archived V8 and uses the original hard-coded timestamps, crops and audio. Think of that edit as the visual example.
 
-| What | Where |
-| --- | --- |
-| Removed pause (`CUT_A`, `CUT_B`, `END`, in frames) and `CAPTIONS` | `render/render_reel_v2.py` |
-| Bottom-panel face crop (`lower`) | `render/render_reel_v2.py`, plus the 20.4–20.5 s patch in `render_reel_v7.py` |
-| Upper retiming and orbit speed ramp | `top` in `render_reel_v2.py` and `render_reel_v3.py` |
-| Cursor path, zooms, upload times | `render/render_reel_v5.py` |
-| Generate press | `render/render_reel_v7.py` |
-| Typed prompt, typing times, music offset, every sound cue | `render/rebuild.py` |
+### 1. Prepare the base and cumulative looks
 
-Times in code are **source** times on the master. After the removed pause, final time = source time − 2.125 s. `rebuild.py` regenerates the cue sheet in `.build/episode-002/`; `captions/` files are exports and do not drive the render. `replace_thumbnails.py` does not change the MacBook orbit's screen, which uses `studio-clean-start.png`.
+Collect the new presenter’s approved identity, voice, ordinary outfit, room and spoken hook. Prepare clean 16:9 base framing and the individual cumulative fixed-look references. Keep the original shirt in the first improved look. The new outfit starts in the wardrobe reference and persists through the later lighting/set looks. Use only a single intended look per generation. Follow [new avatar generation directions](prompts/NEW_AVATAR_GENERATION.md) and the current model catalog. Old asset IDs, Spark quotes and example timecodes are archival.
 
-10. **Check** with [QA](qa/README.md), then hand off one playable master plus the editable assets. Publishing needs a separate instruction: see [publishing](publishing/README.md).
+### 2. Generate and lock one base master
+
+Create one continuous single-view talking clip with the original wardrobe, room, camera and lighting. Check every speech beat, including the ending. If the original look changes, repair the master first. Resolve unwanted pauses or duplicates and approve the continuous final base master before doing any top generation. Save its hash. This one file is the bottom panel and only dialogue source throughout the final Reel. The bottom may be cropped for framing but always reads the exact same master.
+
+### 3. Measure actual new speech
+
+Transcribe and listen at word level to the accepted master. Copy [new-take-plan.template.json](render/new-take-plan.template.json) to the new episode root as `new-take-plan.json`. Record the first audible frame at 24 fps for the first Fixed, outfit answer, lighting Fixed, set answer, walkthrough entrance and CTA. Use the actual new answer words, even if the outfit answer is changed to Done. Measure and fill the plan **before spending on top restyles**. The locked master is the new timeline. If its timing changes, remeasure.
+
+### 4. Generate fixed-look top clips
+
+Quote and generate each upper clip individually from the corresponding source interval of the accepted single-view master, including source handles for supported model lengths. Use the approved reference for that one cumulative look. Top begins with the same base master. First improvement keeps original shirt; wardrobe clip begins already in the new outfit; lighting clip retains the outfit; final set clip retains outfit and new lighting. Keep each clip in its assigned look from first frame through last. Conform the top clips to the actual words and gestures of the master. If a generated segment is wrong, repair that specific segment. The editor controls precisely when each appearance is revealed.
+
+Generate the separate laptop orbit and CTA from their appropriate sources. Capture clean real Studio UI in the six states under [studio-ui](references/studio-ui/). Show outfit-only and empty-location attachments. Assemble this top-track walkthrough independently of the bottom.
+
+### 5. Assemble from the locked timeline
+
+Use [the new-take split-screen assembly](render/README.md#new-presenter-assembly) or the same track rules in the editor. Fill actual asset paths and aligned source-in frames. The bottom is the unmodified master footage and speech; only the upper clip changes at the measured cue frames. At the wardrobe answer, top has original shirt through the preceding frame, then the new outfit on the answer frame. The bottom stays in the original shirt at every frame. Check before/on/after all four reveal cues and all scene transitions, then watch the entire composite.
+
+### 6. Retime captions, UI and exact sounds
+
+Use the [caption style](captions/README.md) with the actual voice timings. Align Studio clicks, attachments, typing and Generate to the new words and visible actions. Use the [mandatory sound-effects workflow](audio/README.md#new-presenter-sound-effects) to retime all matching archived cues using the exact included music and effect files. Keep each recorded source offset, speed and excerpt and starting gain. Never default to the editor's unrelated effects. Use the single base voice with music and effects underneath. Final captions, UI and sound must align to the new cue map, not the archived V8 times.
+
+### 7. Review and deliver
+
+Run the [episode QA checklist](qa/README.md) for the new version, verify both panels at each actual answer, verify the exact retimed audio asset list and listen to the full export. Repair the specific failed segment before final delivery. Save the playable video, new cue maps, editable project and episode handoff. Publishing needs a separate instruction; see [publishing](publishing/README.md).

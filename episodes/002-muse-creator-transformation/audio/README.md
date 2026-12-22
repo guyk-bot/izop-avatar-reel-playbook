@@ -4,6 +4,17 @@
 - [sound-cues.json](sound-cues.json): V8 cue sheet with paths made relative to the episode folder.
 - [voice/](voice/README.md), [library/](library/README.md).
 
+## New presenter sound effects
+
+**Use the same files as the accepted V8.** This is a required rule for the same-format Muse Reel. The music and exact 20 effect files are included in [library](library/README.md). [sound-cues.json](sound-cues.json) identifies each of the 45 cues by action and file path, source offset, length, gain and playback speed. A similar title or sound is insufficient. Import/select these precise downloaded Epidemic Sound assets. Keep all other editor default effects out of the mix. Only the approved master supplies dialogue.
+
+- The first Fixed, outfit answer, second Fixed and set answer use their original accents. Use the original outfit whoosh as a lead-in to the exact cut; the achievement sound lands on the same answer frame as the new wardrobe reveal, even if the answer says Done instead of Upgraded.
+- Preserve the mascot jump and settle, orbit, clicks, model-selection confirmation, three uploads, downloaded keyboard typing, scrolling, Generate click and confirm, return transition and farewell shimmer when those actions are present. Place each cue on its real action in the edit.
+- Keep the original music from 8 seconds into the file. Fit the music to the actual new duration, keep dialogue loud and clear, and allow the original shimmer tail to finish.
+- Use a new retimed cue map, not archived time values. Match each event to the same file with its original source offset, length, speed and starting gain. If an event was intentionally removed, record the approved omitted cue and reason. Do not quietly replace or omit matching effects.
+
+Use the [new-presenter sound helper](../render/README.md#new-presenter-audio) to prepare/validate the new cue positions and mix the original audio assets on the new track. Listen to the final mix before handoff. The mix recipe and cue table below are the archival reference for V8 on Guy’s recording.
+
 ## Mix recipe
 
 1. Dialogue from `master.mp4`: 70 Hz high-pass, `loudnorm=I=-14:TP=-1.5:LRA=7`. Source 15.0833–17.2083 s is removed with 12 ms fades.

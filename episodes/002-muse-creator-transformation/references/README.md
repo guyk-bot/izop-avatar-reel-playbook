@@ -9,4 +9,4 @@
 | [laptop/](laptop/) | Orbit inputs and green-screen plates |
 | [storyboard/](storyboard/) | Planning boards |
 
-These show Guy and are examples. Use your own images. For real identity photos of the original presenter see [Episode 001 references](../../001-solo-creator/references/README.md); whether those exact files were inputs here was not recorded.
+These show Guy and are examples. Use your own images. The master receives only original clothing, ordinary room, base lighting, identity photos and voice. Upgraded outfit, cinematic lighting, loft, mascot and combined storyboard references are reserved for the separate top clips. Each top generation receives only the intended cumulative look. For real identity photos of the original presenter see [Episode 001 references](../../001-solo-creator/references/README.md); whether those exact files were inputs here was not recorded.

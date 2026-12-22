@@ -2,6 +2,8 @@
 
 ## 1. Set the brief
 
+For split-screen Muse creator transformations, start with [Episode 002’s new-version workflow](../episodes/002-muse-creator-transformation/REPRODUCE.md#b-make-your-own-version). It uses a locked base master, answer-frame top edits and the exact archived sound library. The remainder of this page records Episode 001’s single-presenter workflow.
+
 Use the human-supplied first two seconds. Keep the general structure from the example: short hook, quick explanation of the avatar and generation, a practical ChatGPT/iZop workflow, then a direct CTA. Keep delivery conversational. Record the supplied hook, avatar, rights-cleared asset choices, and any departure from the example in the episode README.
 
 Output target is a 1080 × 1920 vertical MP4 at 25 fps. Episode 001 is 21.68 seconds. Let the approved speech determine duration before booking generation. Fit the words into the shot naturally, with a normal pace and visible breathing.

@@ -1,0 +1,89 @@
+{
+  "fps": 24,
+  "master": "video/source/NEW-base-master.mp4",
+  "masterSha256": "<SHA256 of approved base master>",
+  "durationFrames": null,
+  "cues": [
+    {
+      "id": "first_fixed",
+      "spoken": "<actual first answer>",
+      "frame": null
+    },
+    {
+      "id": "outfit_upgraded",
+      "spoken": "<actual outfit answer>",
+      "frame": null
+    },
+    {
+      "id": "lighting_fixed",
+      "spoken": "<actual lighting answer>",
+      "frame": null
+    },
+    {
+      "id": "set_done",
+      "spoken": "<actual set answer>",
+      "frame": null
+    },
+    {
+      "id": "walkthrough",
+      "spoken": "<actual walkthrough transition words>",
+      "frame": null
+    },
+    {
+      "id": "cta",
+      "spoken": "<actual CTA first words>",
+      "frame": null
+    }
+  ],
+  "topSegments": [
+    {
+      "look": "base",
+      "startCue": "start",
+      "endCue": "first_fixed",
+      "file": "video/source/NEW-base-master.mp4",
+      "sourceStartFrame": 0
+    },
+    {
+      "look": "charisma",
+      "startCue": "first_fixed",
+      "endCue": "outfit_upgraded",
+      "file": "video/source/top-charisma.mp4",
+      "sourceStartFrame": null
+    },
+    {
+      "look": "outfit",
+      "startCue": "outfit_upgraded",
+      "endCue": "lighting_fixed",
+      "file": "video/source/top-outfit.mp4",
+      "sourceStartFrame": null
+    },
+    {
+      "look": "lighting",
+      "startCue": "lighting_fixed",
+      "endCue": "set_done",
+      "file": "video/source/top-lighting.mp4",
+      "sourceStartFrame": null
+    },
+    {
+      "look": "set",
+      "startCue": "set_done",
+      "endCue": "walkthrough",
+      "file": "video/source/top-set.mp4",
+      "sourceStartFrame": null
+    },
+    {
+      "look": "walkthrough",
+      "startCue": "walkthrough",
+      "endCue": "cta",
+      "file": "video/source/top-walkthrough.mp4",
+      "sourceStartFrame": null
+    },
+    {
+      "look": "cta",
+      "startCue": "cta",
+      "endCue": "end",
+      "file": "video/source/top-cta.mp4",
+      "sourceStartFrame": null
+    }
+  ]
+}

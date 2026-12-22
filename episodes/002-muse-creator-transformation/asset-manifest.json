@@ -126,8 +126,8 @@
   },
   {
     "path": "audio/README.md",
-    "bytes": 14036,
-    "sha256": "4c63356684e21276478da157ad3ad461a3a2bc806d163cc52265122a296ee831"
+    "bytes": 15924,
+    "sha256": "401a55f8ee2a406d9637b69cab3780b920df42273c1a117007533decfa081cad"
   },
   {
     "path": "audio/sound-cues.json",
@@ -166,8 +166,8 @@
   },
   {
     "path": "NEW_CHAT_PROMPT.md",
-    "bytes": 1442,
-    "sha256": "8513872ab57b0e165b0a7a27bf950a619e147bc259d84ef4227a50a09f343f45"
+    "bytes": 3469,
+    "sha256": "ae4785e2a42cb1e11359f85e0be644d43f672df8d318053169d26cc1c77afd3e"
   },
   {
     "path": "prompts/01-base-master.json",
@@ -191,8 +191,8 @@
   },
   {
     "path": "prompts/README.md",
-    "bytes": 8433,
-    "sha256": "08e0f46bda0fcd76b0e6053b6d3833c2658efd9d542bb2e70c6b29cf3f11b76c"
+    "bytes": 8916,
+    "sha256": "612c4d1911e630f8d966f67427d23f5e66177ea0af151d0d6cea06d73ec30f4c"
   },
   {
     "path": "prompts/storyboard-image-prompt.txt",
@@ -211,13 +211,13 @@
   },
   {
     "path": "qa/README.md",
-    "bytes": 1502,
-    "sha256": "fcc1c0c020705ba0c07a4006440b27192128030c04133a152b26364d03a55676"
+    "bytes": 3221,
+    "sha256": "01b72f774abcd4b8c607ec4fde4e9d783dc7034fa85982f1b7a96bd618b50def"
   },
   {
     "path": "README.md",
-    "bytes": 3202,
-    "sha256": "c3d37ec6e9b6a530dc9d7bf34cee3530514c271827e67110587b237dd3769c56"
+    "bytes": 3906,
+    "sha256": "432a839058d99dada93fd8a2aa383627e5705d38e112d65c62a3965eccdd43ee"
   },
   {
     "path": "references/laptop/green-screen-close.png",
@@ -256,8 +256,8 @@
   },
   {
     "path": "references/README.md",
-    "bytes": 744,
-    "sha256": "bb750f437ccb3ed5b7f4a6e5f424d8bc9452da2689ec2f740ef667741ce572cd"
+    "bytes": 1035,
+    "sha256": "d7b386bcde73f5dcdcd40df5c304568418ba3f4e7788ea9c6311638e83dbb55f"
   },
   {
     "path": "references/stills/01-base-video-framing.png",
@@ -396,8 +396,8 @@
   },
   {
     "path": "render/README.md",
-    "bytes": 903,
-    "sha256": "36a815f924a2acadb7d2d6f55c371133c2f796fb7e832ec32dd6a72248703ce0"
+    "bytes": 4556,
+    "sha256": "4e73696f5aa393b19c33b82a108ab2679a2e6b4639c546a3cdb0f0be54ea83a7"
   },
   {
     "path": "render/rebuild.py",
@@ -446,8 +446,8 @@
   },
   {
     "path": "REPRODUCE.md",
-    "bytes": 4316,
-    "sha256": "da0df35ecd39bc7235f7168fb3918dafc8cdc0dd0f7f8e74d3970e5bf9e0b4b1"
+    "bytes": 5936,
+    "sha256": "185b7791f7ed96dca04c611392c2d82f353fd76d51ebc8773fe07bdc5a08d7dd"
   },
   {
     "path": "video/final-reel.mp4",
@@ -496,12 +496,32 @@
   },
   {
     "path": "video/source/README.md",
-    "bytes": 483,
-    "sha256": "017b758420d1bcb1f611d4b54175ca7c521982a90bfe9256471328dee480b3ad"
+    "bytes": 777,
+    "sha256": "a246a265e24e5742344864b6f54c372270101bf9b755c6b8daeeb5da4eecf198"
   },
   {
     "path": "video/source/upper.mp4",
     "bytes": 8688902,
     "sha256": "7671b232f19d3b57ba4fabe8fa69aed800a738e852a288bb2ff847008daa870f"
+  },
+  {
+    "path": "prompts/NEW_AVATAR_GENERATION.md",
+    "bytes": 7272,
+    "sha256": "439c114e9038e52a7e8d4bf79b705c4cf03eab60a391aae3948a22d1636b35d0"
+  },
+  {
+    "path": "render/assemble_split_screen.py",
+    "bytes": 7580,
+    "sha256": "5a92dfe44e8cb4aa1be7bd57f00b4d2153972450d7403876f591ab5fe691f76a"
+  },
+  {
+    "path": "render/new-take-plan.template.json",
+    "bytes": 2029,
+    "sha256": "b955a2aa70a39b7f88af341c3ebcbfc36b9328e36a5382d22be1208faabf460b"
+  },
+  {
+    "path": "render/retime_audio.py",
+    "bytes": 8084,
+    "sha256": "81e7e67fb1c2ab225408fae5b2e093a643da62325f1b1e03e81c6334d00609e1"
   }
 ]
