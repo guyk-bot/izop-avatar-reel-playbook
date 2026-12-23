@@ -1,0 +1,13 @@
+# Paste this into the AI chat on the other computer
+
+Open the latest guyk-bot/izop-avatar-reel-playbook repository and read AGENTS.md and episodes/003-claude-izop-workflow/README.md, REPRODUCE.md, prompts/README.md, audio/README.md, captions/README.md, motion3d/README.md, render/README.md, qa/README.md and publishing/README.md. Review the published final MP4 and the rejected videos first.
+
+Use my own authorized avatar/voice and the hook I provide. If I supply a CTA, use it consistently. Otherwise keep “Comment iZop, and I'll send you the link.” Keep the instructional body. Generate a matched head-and-shoulders storyboard for my approval. Use HappyWan image-to-video at 480p with individual approved stills, my explicit voice reference, no video references, and the two-part generation directions. Check the live quote and get required approval. Only rerender a genuinely unusable take.
+
+Verify the complete script by independent transcription and listening before adding graphics. Ensure the voice sounds like me, friendly, charismatic, clear, varied pitch and purposeful intense body language. Avoid slow-motion and monotone delivery, accent drift or unnatural teeth and face. Use synchronized picture/audio edits. Build timing from the actual clean master with the included alignment and retiming utilities.
+
+Use the included 3D motion assets and exact music and sound file for each cue, retimed to the actual new words and visual actions. Keep my face visible underneath the genuine clean Claude connection panels with a natural Mac-style cursor. Use the final edit's typography, two rows for manage your ENTIRE, content creation WORKFLOW and manage your COMMENTS. White manage/your and Comment, orange Claude with icon, gradient Instagram, yellow keywords, no commas or periods. No workflow or analytics chart motion on those phrases. Show the seven platform icons with the corresponding original cue, no label or border, then finish the CTA.
+
+Inspect every part of the final pre-upscale composite. Only then use iZop's 1080p upscale once. Verify actual media resolution, captions, final audio and selected cover. Prepare one multi-platform draft for my own authorized brand, correct sender accounts, captions and exact guide/CTA. Use the all-comments AutoDM flow on both Meta platforms, verify previews and covers, and get my approval before publication. After publishing verify actual reply, DM, each button/follow and guide link with a separate eligible test account. Document latency and any error.
+
+Save my new episode in a new folder with prompts, reference assets, actual retimed caption and sound cues, raw/rejected/approved videos, final export, cost and AutoDM test results. Preserve this example intact.

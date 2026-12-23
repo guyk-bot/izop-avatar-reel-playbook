@@ -1,0 +1,15 @@
+{
+  "title": "Connect Claude to iZop",
+  "guideUrl": "https://www.izop.ai/ai-mode/claude",
+  "keywords": [
+    "IZOP"
+  ],
+  "matchAnyComment": true,
+  "hideKeywordComments": false,
+  "offerKind": "content_guide",
+  "platforms": [
+    "INSTAGRAM",
+    "FACEBOOK"
+  ],
+  "spokenCTA": "Comment iZop, and I'll send you the link."
+}

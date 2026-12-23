@@ -1,0 +1,48 @@
+{
+  "quote": {
+    "quoteId": "4fb34b67-4869-4011-8633-648d8c9d5fc3",
+    "sparks": 33,
+    "kind": "video",
+    "autoApprove": false,
+    "modelId": "happywan",
+    "model": "HappyWan",
+    "resolution": "480p",
+    "workflow": "image-to-video",
+    "seconds": 6,
+    "billedSeconds": 6,
+    "referenceBilledSeconds": 0,
+    "imageIds": [
+      "import-e65987f3072a407d23ddfd97b3812be8",
+      "upload-9788c9c3-a986-4ff3-b30e-fb93e6dcf85b",
+      "upload-08fb8ff7-cc76-49ed-9c38-d7c160692b59"
+    ],
+    "videoIds": []
+  },
+  "request": {
+    "brandId": "brand-default",
+    "avatarId": "05cb7994-3b2e-4b74-bdec-7c68abb18430",
+    "modelId": "happywan",
+    "workflow": "image-to-video",
+    "aspectRatio": "9:16",
+    "resolution": "480p",
+    "audioId": "e3853b74-761f-47f1-9719-9a82c445c12d",
+    "useAvatarAudio": false,
+    "imageIds": [
+      "import-e65987f3072a407d23ddfd97b3812be8",
+      "upload-9788c9c3-a986-4ff3-b30e-fb93e6dcf85b",
+      "upload-08fb8ff7-cc76-49ed-9c38-d7c160692b59"
+    ],
+    "videoIds": [],
+    "consent": true,
+    "seconds": 6,
+    "dialogue": "Comment iZop, and I'll send you the link.",
+    "direction": "Same Guy Kogen avatar and approved shot, close head-and-shoulders, olive jacket, dark violet-lit studio. Say the entire exact line naturally in about 3.8–4.5 seconds, pronounce iZop 'eye-zop', genuinely warm friendly expression, animated eye contact, small inviting hand gesture, clear conversational English with Guy's exact approved voice reference. Finish with a relaxed smile. Natural speaking speed and movement. Preserve face, teeth, eyes, hair, wardrobe, framing and lighting. No music or captions."
+  },
+  "status": "completed and exact CTA verified",
+  "taskId": "video_4fb34b67-4869-4011-8633-648d8c9d5fc3",
+  "result": {
+    "id": "video-0b037104d8fbe8a3ec42bf28306488ab1979941592b06eb53820695dd859e17f",
+    "seconds": 6.04,
+    "providerPrompt": "Keep the avatar’s likeness from the first 3 reference photos consistent throughout the clip. Same Guy Kogen avatar and approved shot, close head-and-shoulders, olive jacket, dark violet-lit studio. Say the entire exact line naturally in about 3.8–4.5 seconds, pronounce iZop 'eye-zop', genuinely warm friendly expression, animated eye contact, small inviting hand gesture, clear conversational English with Guy's exact approved voice reference. Finish with a relaxed smile. Natural speaking speed and movement. Preserve face, teeth, eyes, hair, wardrobe, framing and lighting. No music or captions. For the avatar’s body proportions, use approximately 190 cm tall and approximately 90 kg as guidance and preserve their build from the reference photos. Use @Audio1 as the reference for the avatar’s voice and delivery. Have the avatar say this dialogue: \"Comment iZop, and I'll send you the link.\"."
+  }
+}

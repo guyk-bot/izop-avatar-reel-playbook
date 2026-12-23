@@ -1,0 +1,241 @@
+{
+  "file": "HappyWan Regenerated - Take 1.mp4",
+  "expected": "Claude just annihilated Instagram. You can now manage your entire content creation workflow, social media engagement, and analytics directly from Claude. Here's how to set it up. Open Claude, go to Plugins, add the iZop Studio connector, and sign in for free.",
+  "heard": "Claude just annihilated Instagram. You can now manage your entire content creation workflow, social media engagement and analytics directly from Claude. Here's how to set it up. Open Claude, go to plugins, add the iZop Studio connector and sign in for free.",
+  "differences": [],
+  "spoken_seconds": 20.8,
+  "words_per_minute": 121.2,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.8,
+      "text": "Claude just annihilated Instagram. You can now manage your entire content creation workflow,",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.68,
+          "word": "Claude"
+        },
+        {
+          "start": 0.68,
+          "end": 0.98,
+          "word": "just"
+        },
+        {
+          "start": 0.98,
+          "end": 2.1,
+          "word": "annihilated"
+        },
+        {
+          "start": 2.1,
+          "end": 2.54,
+          "word": "Instagram."
+        },
+        {
+          "start": 3.56,
+          "end": 3.7,
+          "word": "You"
+        },
+        {
+          "start": 3.7,
+          "end": 3.82,
+          "word": "can"
+        },
+        {
+          "start": 3.82,
+          "end": 4.06,
+          "word": "now"
+        },
+        {
+          "start": 4.06,
+          "end": 4.4,
+          "word": "manage"
+        },
+        {
+          "start": 4.4,
+          "end": 4.62,
+          "word": "your"
+        },
+        {
+          "start": 4.62,
+          "end": 4.98,
+          "word": "entire"
+        },
+        {
+          "start": 4.98,
+          "end": 5.72,
+          "word": "content"
+        },
+        {
+          "start": 5.72,
+          "end": 6.08,
+          "word": "creation"
+        },
+        {
+          "start": 6.08,
+          "end": 6.8,
+          "word": "workflow,"
+        }
+      ]
+    },
+    {
+      "start": 7.26,
+      "end": 15.52,
+      "text": "social media engagement and analytics directly from Claude. Here's how to set it up. Open Claude,",
+      "words": [
+        {
+          "start": 7.26,
+          "end": 7.54,
+          "word": "social"
+        },
+        {
+          "start": 7.54,
+          "end": 7.94,
+          "word": "media"
+        },
+        {
+          "start": 7.94,
+          "end": 8.44,
+          "word": "engagement"
+        },
+        {
+          "start": 8.44,
+          "end": 9.14,
+          "word": "and"
+        },
+        {
+          "start": 9.14,
+          "end": 9.66,
+          "word": "analytics"
+        },
+        {
+          "start": 9.66,
+          "end": 10.64,
+          "word": "directly"
+        },
+        {
+          "start": 10.64,
+          "end": 11.3,
+          "word": "from"
+        },
+        {
+          "start": 11.3,
+          "end": 11.52,
+          "word": "Claude."
+        },
+        {
+          "start": 12.64,
+          "end": 13.24,
+          "word": "Here's"
+        },
+        {
+          "start": 13.24,
+          "end": 13.36,
+          "word": "how"
+        },
+        {
+          "start": 13.36,
+          "end": 13.52,
+          "word": "to"
+        },
+        {
+          "start": 13.52,
+          "end": 13.68,
+          "word": "set"
+        },
+        {
+          "start": 13.68,
+          "end": 13.82,
+          "word": "it"
+        },
+        {
+          "start": 13.82,
+          "end": 14.02,
+          "word": "up."
+        },
+        {
+          "start": 15.24,
+          "end": 15.24,
+          "word": "Open"
+        },
+        {
+          "start": 15.24,
+          "end": 15.52,
+          "word": "Claude,"
+        }
+      ]
+    },
+    {
+      "start": 15.52,
+      "end": 20.8,
+      "text": "go to plugins, add the iZop Studio connector and sign in for free.",
+      "words": [
+        {
+          "start": 15.52,
+          "end": 16.3,
+          "word": "go"
+        },
+        {
+          "start": 16.3,
+          "end": 16.46,
+          "word": "to"
+        },
+        {
+          "start": 16.46,
+          "end": 16.72,
+          "word": "plugins,"
+        },
+        {
+          "start": 17.3,
+          "end": 17.72,
+          "word": "add"
+        },
+        {
+          "start": 17.72,
+          "end": 17.92,
+          "word": "the"
+        },
+        {
+          "start": 17.92,
+          "end": 18.32,
+          "word": "iZop"
+        },
+        {
+          "start": 18.32,
+          "end": 18.64,
+          "word": "Studio"
+        },
+        {
+          "start": 18.64,
+          "end": 18.92,
+          "word": "connector"
+        },
+        {
+          "start": 18.92,
+          "end": 19.86,
+          "word": "and"
+        },
+        {
+          "start": 19.86,
+          "end": 20.12,
+          "word": "sign"
+        },
+        {
+          "start": 20.12,
+          "end": 20.36,
+          "word": "in"
+        },
+        {
+          "start": 20.36,
+          "end": 20.54,
+          "word": "for"
+        },
+        {
+          "start": 20.54,
+          "end": 20.8,
+          "word": "free."
+        }
+      ]
+    }
+  ]
+}

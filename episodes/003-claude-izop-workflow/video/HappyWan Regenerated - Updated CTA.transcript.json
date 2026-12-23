@@ -1,0 +1,57 @@
+{
+  "file": "HappyWan Regenerated - Updated CTA.mp4",
+  "expected": "Comment iZop, and I'll send you the link.",
+  "heard": "Comment iZop and I'll send you the link.",
+  "differences": [],
+  "spoken_seconds": 2.379999999999999,
+  "words_per_minute": 201.7,
+  "segments": [
+    {
+      "start": 1.0400000000000011,
+      "end": 3.42,
+      "text": "Comment iZop and I'll send you the link.",
+      "words": [
+        {
+          "start": 1.0400000000000011,
+          "end": 1.4400000000000006,
+          "word": "Comment"
+        },
+        {
+          "start": 1.4400000000000006,
+          "end": 1.84,
+          "word": "iZop"
+        },
+        {
+          "start": 1.84,
+          "end": 2.58,
+          "word": "and"
+        },
+        {
+          "start": 2.58,
+          "end": 2.74,
+          "word": "I'll"
+        },
+        {
+          "start": 2.74,
+          "end": 2.94,
+          "word": "send"
+        },
+        {
+          "start": 2.94,
+          "end": 3.12,
+          "word": "you"
+        },
+        {
+          "start": 3.12,
+          "end": 3.22,
+          "word": "the"
+        },
+        {
+          "start": 3.22,
+          "end": 3.42,
+          "word": "link."
+        }
+      ]
+    }
+  ]
+}

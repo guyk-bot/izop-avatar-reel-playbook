@@ -1,0 +1,122 @@
+1
+00:00:00,145 --> 00:00:00,885
+Claude just
+
+2
+00:00:00,885 --> 00:00:02,540
+annihilated Instagram
+
+3
+00:00:02,605 --> 00:00:03,145
+You can now
+
+4
+00:00:03,145 --> 00:00:04,345
+manage your
+ENTIRE
+
+5
+00:00:04,345 --> 00:00:06,010
+content creation
+WORKFLOW
+
+6
+00:00:06,165 --> 00:00:07,520
+social media engagement
+
+7
+00:00:07,725 --> 00:00:08,700
+and analytics
+
+8
+00:00:08,905 --> 00:00:10,345
+directly from Claude
+
+9
+00:00:10,345 --> 00:00:10,885
+Here's how to
+
+10
+00:00:10,885 --> 00:00:11,500
+set it up
+
+11
+00:00:11,505 --> 00:00:12,260
+Open Claude
+
+12
+00:00:12,545 --> 00:00:13,480
+go to Plugins
+
+13
+00:00:13,625 --> 00:00:14,325
+add the iZop
+
+14
+00:00:14,325 --> 00:00:15,340
+Studio connector
+
+15
+00:00:15,405 --> 00:00:16,560
+and sign in for free
+
+16
+00:00:16,725 --> 00:00:17,980
+Then ask Claude to
+
+17
+00:00:18,005 --> 00:00:19,385
+analyze your social media
+
+18
+00:00:19,385 --> 00:00:20,345
+performance and
+
+19
+00:00:20,345 --> 00:00:22,100
+plan next week's content
+
+20
+00:00:22,165 --> 00:00:22,665
+It can write
+
+21
+00:00:22,665 --> 00:00:23,440
+your scripts
+
+22
+00:00:23,585 --> 00:00:25,540
+generate images and videos
+
+23
+00:00:25,765 --> 00:00:26,860
+edit your footage
+
+24
+00:00:27,025 --> 00:00:28,350
+manage your
+COMMENTS
+
+25
+00:00:28,405 --> 00:00:29,360
+and messages
+
+26
+00:00:29,445 --> 00:00:30,765
+and schedule content
+
+27
+00:00:30,765 --> 00:00:32,880
+across all your connected socials
+
+28
+00:00:33,085 --> 00:00:34,300
+Comment iZop
+
+29
+00:00:34,805 --> 00:00:35,325
+and I'll send
+
+30
+00:00:35,325 --> 00:00:35,940
+you the link

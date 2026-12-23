@@ -1,0 +1,104 @@
+{
+  "status": "both renders completed and 91 words verified",
+  "totalSparks": 258,
+  "previousTake": {
+    "job": "video_58afac35-dd68-4de1-9f2e-489a7d3661e3",
+    "result": "incomplete dialogue, slow pace and unfavorable accent/expression; rejected by user"
+  },
+  "takes": [
+    {
+      "quote": {
+        "quoteId": "9cb4b4d3-a404-4f62-a763-9ba8018bf4eb",
+        "sparks": 124,
+        "kind": "video",
+        "autoApprove": false,
+        "modelId": "happywan",
+        "model": "HappyWan",
+        "resolution": "480p",
+        "workflow": "image-to-video",
+        "seconds": 23,
+        "billedSeconds": 23,
+        "referenceBilledSeconds": 0,
+        "imageIds": [
+          "import-e65987f3072a407d23ddfd97b3812be8",
+          "upload-9788c9c3-a986-4ff3-b30e-fb93e6dcf85b",
+          "upload-08fb8ff7-cc76-49ed-9c38-d7c160692b59"
+        ],
+        "videoIds": []
+      },
+      "request": {
+        "brandId": "brand-default",
+        "avatarId": "05cb7994-3b2e-4b74-bdec-7c68abb18430",
+        "modelId": "happywan",
+        "workflow": "image-to-video",
+        "aspectRatio": "9:16",
+        "resolution": "480p",
+        "audioId": "e3853b74-761f-47f1-9719-9a82c445c12d",
+        "useAvatarAudio": false,
+        "imageIds": [
+          "import-e65987f3072a407d23ddfd97b3812be8",
+          "upload-9788c9c3-a986-4ff3-b30e-fb93e6dcf85b",
+          "upload-08fb8ff7-cc76-49ed-9c38-d7c160692b59"
+        ],
+        "videoIds": [],
+        "consent": true,
+        "seconds": 23,
+        "dialogue": "Claude just annihilated Instagram. You can now manage your entire content creation workflow, social media engagement, and analytics directly from Claude. Here's how to set it up. Open Claude, go to Plugins, add the iZop Studio connector, and sign in for free.",
+        "direction": "IDENTITY AND SET: Match the approved opening shot precisely. Guy Kogen's actual face, hair, eyes, teeth, olive suede jacket and ivory shirt. Dark charcoal studio, subtle violet glow and soft off-camera rim lighting, no visible blue tube. Chest-up close framing, steady eye-level lens, consistent natural skin texture. PERFORMANCE: Guy is speaking directly to a close friend, delighted to share a genuinely useful discovery. Warm, sincere eye contact, open relaxed eyebrows, subtle friendly smile in the eyes and corners of mouth; expressive shifts in face and shoulders, purposeful natural hand gestures low in frame; energetic but composed. Conversational, clear pronunciation of English, preserve Guy's authentic vocal identity and pronunciation as heard in the supplied approved voice reference. Match the reference's natural pitch, rhythm and timbre, with clear US English phonetics. Avoid Russian-accented vowels/consonants, artificial register shifts, deadpan, overacting, lip or tooth distortion. Start speaking on the first frame. Aim for 135–150 words/minute with very short natural phrase boundaries. Deliver every word in order with natural emphasis and pitch variety. No drawn-out vowels, long pauses, filler words, robotic or slow-motion performance. Use normal-speed physical motion and speech. Keep eyes on the lens. No added text, music, graphics or cuts. TIMING: 0–3s opening hook, punchy but friendly. 3–12s explanation of workflow, engagement and analytics. 12–14s setup lead-in. 14–21s plugin installation and free sign-in. Finish all dialogue by 22 seconds. Hold a natural relaxed smile briefly."
+      }
+    },
+    {
+      "quote": {
+        "quoteId": "cac79103-d6ff-49bb-86f6-8d9d7e836f34",
+        "sparks": 134,
+        "kind": "video",
+        "autoApprove": false,
+        "modelId": "happywan",
+        "model": "HappyWan",
+        "resolution": "480p",
+        "workflow": "image-to-video",
+        "seconds": 25,
+        "billedSeconds": 25,
+        "referenceBilledSeconds": 0,
+        "imageIds": [
+          "import-e65987f3072a407d23ddfd97b3812be8",
+          "upload-9788c9c3-a986-4ff3-b30e-fb93e6dcf85b",
+          "upload-08fb8ff7-cc76-49ed-9c38-d7c160692b59"
+        ],
+        "videoIds": []
+      },
+      "request": {
+        "brandId": "brand-default",
+        "avatarId": "05cb7994-3b2e-4b74-bdec-7c68abb18430",
+        "modelId": "happywan",
+        "workflow": "image-to-video",
+        "aspectRatio": "9:16",
+        "resolution": "480p",
+        "audioId": "e3853b74-761f-47f1-9719-9a82c445c12d",
+        "useAvatarAudio": false,
+        "imageIds": [
+          "import-e65987f3072a407d23ddfd97b3812be8",
+          "upload-9788c9c3-a986-4ff3-b30e-fb93e6dcf85b",
+          "upload-08fb8ff7-cc76-49ed-9c38-d7c160692b59"
+        ],
+        "videoIds": [],
+        "consent": true,
+        "seconds": 25,
+        "dialogue": "Then ask Claude to analyze your social media performance and plan next week's content. It can write your scripts, generate images and videos, edit your footage, manage your comments and messages, and schedule content across all your connected socials. Comment AI, and I'll send you the full setup guide.",
+        "direction": "IDENTITY AND SET: Match the approved opening shot precisely. Guy Kogen's actual face, hair, eyes, teeth, olive suede jacket and ivory shirt. Dark charcoal studio, subtle violet glow and soft off-camera rim lighting, no visible blue tube. Chest-up close framing, steady eye-level lens, consistent natural skin texture. PERFORMANCE: Guy is speaking directly to a close friend, delighted to share a genuinely useful discovery. Warm, sincere eye contact, open relaxed eyebrows, subtle friendly smile in the eyes and corners of mouth; expressive shifts in face and shoulders, purposeful natural hand gestures low in frame; energetic but composed. Conversational, clear pronunciation of English, preserve Guy's authentic vocal identity and pronunciation as heard in the supplied approved voice reference. Match the reference's natural pitch, rhythm and timbre, with clear US English phonetics. Avoid Russian-accented vowels/consonants, artificial register shifts, deadpan, overacting, lip or tooth distortion. Start speaking on the first frame. Aim for 135–150 words/minute with very short natural phrase boundaries. Deliver every word in order with natural emphasis and pitch variety. No drawn-out vowels, long pauses, filler words, robotic or slow-motion performance. Use normal-speed physical motion and speech. Keep eyes on the lens. No added text, music, graphics or cuts. TIMING: 0–7s analytics and next week's content. 7–18s brisk feature list, emphasize each verb with subtle gesture. 18–24s warm CTA, briefly point down on Comment AI and smile sincerely. Finish the entire dialogue by 24 seconds. Hold natural eye contact briefly."
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "video-0f53e95c073960017b4ea78aa23d03f81a48cc2e993477a06e990f77f90b8848",
+      "seconds": 23.04,
+      "providerPrompt": "Keep the avatar’s likeness from the first 3 reference photos consistent throughout the clip. IDENTITY AND SET: Match the approved opening shot precisely. Guy Kogen's actual face, hair, eyes, teeth, olive suede jacket and ivory shirt. Dark charcoal studio, subtle violet glow and soft off-camera rim lighting, no visible blue tube. Chest-up close framing, steady eye-level lens, consistent natural skin texture. PERFORMANCE: Guy is speaking directly to a close friend, delighted to share a genuinely useful discovery. Warm, sincere eye contact, open relaxed eyebrows, subtle friendly smile in the eyes and corners of mouth; expressive shifts in face and shoulders, purposeful natural hand gestures low in frame; energetic but composed. Conversational, clear pronunciation of English, preserve Guy's authentic vocal identity and pronunciation as heard in the supplied approved voice reference. Match the reference's natural pitch, rhythm and timbre, with clear US English phonetics. Avoid Russian-accented vowels/consonants, artificial register shifts, deadpan, overacting, lip or tooth distorti For the avatar’s body proportions, use approximately 190 cm tall and approximately 90 kg as guidance and preserve their build from the reference photos. Use @Audio1 as the reference for the avatar’s voice and delivery. Have the avatar say this dialogue: \"Claude just annihilated Instagram. You can now manage your entire content creation workflow, social media engagement, and analytics directly from Claude. Here's how to set it up. Open Claude, go to Plugins, add the iZop Studio connector, and sign in for free.\"."
+    },
+    {
+      "id": "video-430097b5322a9b95d5c990534c857f2ff6867b5d2d3bac7686695ae6293bfc7d",
+      "seconds": 25.04,
+      "providerPrompt": "Keep the avatar’s likeness from the first 3 reference photos consistent throughout the clip. IDENTITY AND SET: Match the approved opening shot precisely. Guy Kogen's actual face, hair, eyes, teeth, olive suede jacket and ivory shirt. Dark charcoal studio, subtle violet glow and soft off-camera rim lighting, no visible blue tube. Chest-up close framing, steady eye-level lens, consistent natural skin texture. PERFORMANCE: Guy is speaking directly to a close friend, delighted to share a genuinely useful discovery. Warm, sincere eye contact, open relaxed eyebrows, subtle friendly smile in the eyes and corners of mouth; expressive shifts in face and shoulders, purposeful natural hand gestures low in frame; energetic but composed. Conversational, clear pronunciation of English, preserve Guy's authentic vocal identity and pronunciation as heard in the supplied approved voice reference. Match the reference's natural pitch, rhythm and timbre, with clear US English phonetics. Avoid Russian-accented vowels/consonants, artificial register shifts, deadpan, overacting, lip or tooth distorti For the avatar’s body proportions, use approximately 190 cm tall and approximately 90 kg as guidance and preserve their build from the reference photos. Use @Audio1 as the reference for the avatar’s voice and delivery. Have the avatar say this dialogue: \"Then ask Claude to analyze your social media performance and plan next week's content. It can write your scripts, generate images and videos, edit your footage, manage your comments and messages, and schedule content across all your connected socials. Comment AI, and I'll send you the full setup guide.\"."
+    }
+  ]
+}

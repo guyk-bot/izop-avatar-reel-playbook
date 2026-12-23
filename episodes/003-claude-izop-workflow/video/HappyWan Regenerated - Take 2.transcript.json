@@ -1,0 +1,283 @@
+{
+  "file": "HappyWan Regenerated - Take 2.mp4",
+  "expected": "Then ask Claude to analyze your social media performance and plan next week's content. It can write your scripts, generate images and videos, edit your footage, manage your comments and messages, and schedule content across all your connected socials. Comment AI, and I'll send you the full setup guide.",
+  "heard": "Then, ask Claude to analyze your social media performance and plan next week's content. It can write your scripts, generate images and videos, edit your footage, manage your comments and messages and schedule content across all your connected socials. Comment AI and I'll send you the full setup guide.",
+  "differences": [],
+  "spoken_seconds": 24.56,
+  "words_per_minute": 119.7,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.18,
+      "text": "Then, ask Claude to analyze your social media performance and plan next week's content.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.6,
+          "word": "Then,"
+        },
+        {
+          "start": 0.76,
+          "end": 0.94,
+          "word": "ask"
+        },
+        {
+          "start": 0.94,
+          "end": 1.24,
+          "word": "Claude"
+        },
+        {
+          "start": 1.24,
+          "end": 1.58,
+          "word": "to"
+        },
+        {
+          "start": 1.58,
+          "end": 1.92,
+          "word": "analyze"
+        },
+        {
+          "start": 1.92,
+          "end": 2.44,
+          "word": "your"
+        },
+        {
+          "start": 2.44,
+          "end": 2.7,
+          "word": "social"
+        },
+        {
+          "start": 2.7,
+          "end": 3.16,
+          "word": "media"
+        },
+        {
+          "start": 3.16,
+          "end": 3.52,
+          "word": "performance"
+        },
+        {
+          "start": 3.52,
+          "end": 4.44,
+          "word": "and"
+        },
+        {
+          "start": 4.44,
+          "end": 4.78,
+          "word": "plan"
+        },
+        {
+          "start": 4.78,
+          "end": 5.2,
+          "word": "next"
+        },
+        {
+          "start": 5.2,
+          "end": 5.76,
+          "word": "week's"
+        },
+        {
+          "start": 5.76,
+          "end": 6.18,
+          "word": "content."
+        }
+      ]
+    },
+    {
+      "start": 7.14,
+      "end": 13.88,
+      "text": "It can write your scripts, generate images and videos, edit your footage, manage your",
+      "words": [
+        {
+          "start": 7.14,
+          "end": 7.26,
+          "word": "It"
+        },
+        {
+          "start": 7.26,
+          "end": 7.4,
+          "word": "can"
+        },
+        {
+          "start": 7.4,
+          "end": 7.62,
+          "word": "write"
+        },
+        {
+          "start": 7.62,
+          "end": 7.84,
+          "word": "your"
+        },
+        {
+          "start": 7.84,
+          "end": 8.2,
+          "word": "scripts,"
+        },
+        {
+          "start": 8.82,
+          "end": 9.1,
+          "word": "generate"
+        },
+        {
+          "start": 9.1,
+          "end": 9.84,
+          "word": "images"
+        },
+        {
+          "start": 9.84,
+          "end": 10.26,
+          "word": "and"
+        },
+        {
+          "start": 10.26,
+          "end": 10.68,
+          "word": "videos,"
+        },
+        {
+          "start": 11.28,
+          "end": 11.84,
+          "word": "edit"
+        },
+        {
+          "start": 11.84,
+          "end": 12.08,
+          "word": "your"
+        },
+        {
+          "start": 12.08,
+          "end": 12.52,
+          "word": "footage,"
+        },
+        {
+          "start": 12.98,
+          "end": 13.62,
+          "word": "manage"
+        },
+        {
+          "start": 13.62,
+          "end": 13.88,
+          "word": "your"
+        }
+      ]
+    },
+    {
+      "start": 13.88,
+      "end": 20.34,
+      "text": "comments and messages and schedule content across all your connected socials.",
+      "words": [
+        {
+          "start": 13.88,
+          "end": 14.32,
+          "word": "comments"
+        },
+        {
+          "start": 14.32,
+          "end": 14.96,
+          "word": "and"
+        },
+        {
+          "start": 14.96,
+          "end": 15.44,
+          "word": "messages"
+        },
+        {
+          "start": 15.44,
+          "end": 16.68,
+          "word": "and"
+        },
+        {
+          "start": 16.68,
+          "end": 17.2,
+          "word": "schedule"
+        },
+        {
+          "start": 17.2,
+          "end": 17.74,
+          "word": "content"
+        },
+        {
+          "start": 17.74,
+          "end": 18.16,
+          "word": "across"
+        },
+        {
+          "start": 18.16,
+          "end": 18.8,
+          "word": "all"
+        },
+        {
+          "start": 18.8,
+          "end": 19.04,
+          "word": "your"
+        },
+        {
+          "start": 19.04,
+          "end": 19.38,
+          "word": "connected"
+        },
+        {
+          "start": 19.38,
+          "end": 20.34,
+          "word": "socials."
+        }
+      ]
+    },
+    {
+      "start": 20.34,
+      "end": 24.56,
+      "text": "Comment AI and I'll send you the full setup guide.",
+      "words": [
+        {
+          "start": 20.34,
+          "end": 21.34,
+          "word": "Comment"
+        },
+        {
+          "start": 21.34,
+          "end": 21.72,
+          "word": "AI"
+        },
+        {
+          "start": 21.72,
+          "end": 22.46,
+          "word": "and"
+        },
+        {
+          "start": 22.46,
+          "end": 22.6,
+          "word": "I'll"
+        },
+        {
+          "start": 22.6,
+          "end": 22.82,
+          "word": "send"
+        },
+        {
+          "start": 22.82,
+          "end": 23.08,
+          "word": "you"
+        },
+        {
+          "start": 23.08,
+          "end": 23.26,
+          "word": "the"
+        },
+        {
+          "start": 23.26,
+          "end": 23.54,
+          "word": "full"
+        },
+        {
+          "start": 23.54,
+          "end": 24.18,
+          "word": "setup"
+        },
+        {
+          "start": 24.18,
+          "end": 24.56,
+          "word": "guide."
+        }
+      ]
+    }
+  ]
+}

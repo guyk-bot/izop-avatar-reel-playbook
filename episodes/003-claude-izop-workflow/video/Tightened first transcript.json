@@ -1,0 +1,310 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.7,
+    "text": "Claude just annihilated Instagram. You can now manage your entire content creation workflow,",
+    "words": [
+      {
+        "start": 0.0,
+        "end": 0.32,
+        "word": "Claude"
+      },
+      {
+        "start": 0.32,
+        "end": 0.84,
+        "word": "just"
+      },
+      {
+        "start": 0.84,
+        "end": 1.96,
+        "word": "annihilated"
+      },
+      {
+        "start": 1.96,
+        "end": 2.5,
+        "word": "Instagram."
+      },
+      {
+        "start": 3.16,
+        "end": 3.22,
+        "word": "You"
+      },
+      {
+        "start": 3.22,
+        "end": 3.38,
+        "word": "can"
+      },
+      {
+        "start": 3.38,
+        "end": 3.6,
+        "word": "now"
+      },
+      {
+        "start": 3.6,
+        "end": 4.02,
+        "word": "manage"
+      },
+      {
+        "start": 4.02,
+        "end": 4.32,
+        "word": "your"
+      },
+      {
+        "start": 4.32,
+        "end": 4.66,
+        "word": "entire"
+      },
+      {
+        "start": 4.66,
+        "end": 5.58,
+        "word": "content"
+      },
+      {
+        "start": 5.58,
+        "end": 5.94,
+        "word": "creation"
+      },
+      {
+        "start": 5.94,
+        "end": 6.7,
+        "word": "workflow,"
+      }
+    ]
+  },
+  {
+    "start": 7.02,
+    "end": 14.4,
+    "text": "social media engagement and analytics directly from Claude. Here's how to set it up. Open Claude,",
+    "words": [
+      {
+        "start": 7.02,
+        "end": 7.32,
+        "word": "social"
+      },
+      {
+        "start": 7.32,
+        "end": 7.92,
+        "word": "media"
+      },
+      {
+        "start": 7.92,
+        "end": 8.76,
+        "word": "engagement"
+      },
+      {
+        "start": 8.76,
+        "end": 9.34,
+        "word": "and"
+      },
+      {
+        "start": 9.34,
+        "end": 9.92,
+        "word": "analytics"
+      },
+      {
+        "start": 9.92,
+        "end": 10.82,
+        "word": "directly"
+      },
+      {
+        "start": 10.82,
+        "end": 11.6,
+        "word": "from"
+      },
+      {
+        "start": 11.6,
+        "end": 11.84,
+        "word": "Claude."
+      },
+      {
+        "start": 12.3,
+        "end": 12.66,
+        "word": "Here's"
+      },
+      {
+        "start": 12.66,
+        "end": 12.96,
+        "word": "how"
+      },
+      {
+        "start": 12.96,
+        "end": 13.18,
+        "word": "to"
+      },
+      {
+        "start": 13.18,
+        "end": 13.36,
+        "word": "set"
+      },
+      {
+        "start": 13.36,
+        "end": 13.5,
+        "word": "it"
+      },
+      {
+        "start": 13.5,
+        "end": 13.7,
+        "word": "up."
+      },
+      {
+        "start": 14.14,
+        "end": 14.14,
+        "word": "Open"
+      },
+      {
+        "start": 14.14,
+        "end": 14.4,
+        "word": "Claude,"
+      }
+    ]
+  },
+  {
+    "start": 14.76,
+    "end": 22.18,
+    "text": "go to plugins, add the iZOP studio connector and sign in for free. Then ask Claude to analyze",
+    "words": [
+      {
+        "start": 14.76,
+        "end": 15.02,
+        "word": "go"
+      },
+      {
+        "start": 15.02,
+        "end": 15.24,
+        "word": "to"
+      },
+      {
+        "start": 15.24,
+        "end": 15.5,
+        "word": "plugins,"
+      },
+      {
+        "start": 16.04,
+        "end": 16.2,
+        "word": "add"
+      },
+      {
+        "start": 16.2,
+        "end": 16.48,
+        "word": "the"
+      },
+      {
+        "start": 16.48,
+        "end": 17.08,
+        "word": "iZOP"
+      },
+      {
+        "start": 17.08,
+        "end": 17.64,
+        "word": "studio"
+      },
+      {
+        "start": 17.64,
+        "end": 18.06,
+        "word": "connector"
+      },
+      {
+        "start": 18.06,
+        "end": 18.78,
+        "word": "and"
+      },
+      {
+        "start": 18.78,
+        "end": 19.08,
+        "word": "sign"
+      },
+      {
+        "start": 19.08,
+        "end": 19.36,
+        "word": "in"
+      },
+      {
+        "start": 19.36,
+        "end": 19.72,
+        "word": "for"
+      },
+      {
+        "start": 19.72,
+        "end": 20.02,
+        "word": "free."
+      },
+      {
+        "start": 20.4,
+        "end": 20.4,
+        "word": "Then"
+      },
+      {
+        "start": 20.4,
+        "end": 20.76,
+        "word": "ask"
+      },
+      {
+        "start": 20.76,
+        "end": 21.34,
+        "word": "Claude"
+      },
+      {
+        "start": 21.34,
+        "end": 21.8,
+        "word": "to"
+      },
+      {
+        "start": 21.8,
+        "end": 22.18,
+        "word": "analyze"
+      }
+    ]
+  },
+  {
+    "start": 22.18,
+    "end": 26.5,
+    "text": "your social media performance and plan next week's content.",
+    "words": [
+      {
+        "start": 22.18,
+        "end": 22.76,
+        "word": "your"
+      },
+      {
+        "start": 22.76,
+        "end": 23.12,
+        "word": "social"
+      },
+      {
+        "start": 23.12,
+        "end": 23.54,
+        "word": "media"
+      },
+      {
+        "start": 23.54,
+        "end": 24.08,
+        "word": "performance"
+      },
+      {
+        "start": 24.08,
+        "end": 24.64,
+        "word": "and"
+      },
+      {
+        "start": 24.64,
+        "end": 24.98,
+        "word": "plan"
+      },
+      {
+        "start": 24.98,
+        "end": 25.7,
+        "word": "next"
+      },
+      {
+        "start": 25.7,
+        "end": 26.18,
+        "word": "week's"
+      },
+      {
+        "start": 26.18,
+        "end": 26.5,
+        "word": "content."
+      }
+    ]
+  }
+]

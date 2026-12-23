@@ -1,0 +1,46 @@
+{
+  "postId": "cmxyxng030002h87ecmfq0nv4",
+  "status": "POSTED",
+  "platforms": [
+    {
+      "platform": "INSTAGRAM",
+      "status": "POSTED",
+      "coverMatchedInstagram": true
+    },
+    {
+      "platform": "FACEBOOK",
+      "status": "POSTED",
+      "coverMatchedInstagram": true
+    },
+    {
+      "platform": "TIKTOK",
+      "status": "POSTED",
+      "coverMatchedInstagram": true
+    },
+    {
+      "platform": "YOUTUBE",
+      "status": "POSTED",
+      "coverMatchedInstagram": true
+    },
+    {
+      "platform": "TWITTER",
+      "status": "POSTED",
+      "coverMatchedInstagram": true
+    },
+    {
+      "platform": "LINKEDIN",
+      "status": "POSTED",
+      "coverMatchedInstagram": true
+    },
+    {
+      "platform": "THREADS",
+      "status": "POSTED",
+      "coverMatchedInstagram": true
+    }
+  ],
+  "coverTimeSeconds": 2.5,
+  "coverFrameIndex": 60,
+  "autoDmConfigurationVerified": true,
+  "liveAutoDmTestRecorded": false,
+  "notes": "Native iZop post status confirms all seven posted. Saved review confirmed all seven same video and cover before approval. Separate end-to-end DM test for this Reel was not recorded."
+}

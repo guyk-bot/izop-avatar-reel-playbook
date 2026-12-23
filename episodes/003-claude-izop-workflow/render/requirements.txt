@@ -1,0 +1,7 @@
+opencv-python
+numpy
+Pillow
+imageio-ffmpeg
+faster-whisper
+onnxruntime
+huggingface-hub

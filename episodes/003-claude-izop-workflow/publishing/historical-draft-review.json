@@ -1,0 +1,153 @@
+{
+  "status": "configured_draft",
+  "postId": "cmxyxng030002h87ecmfq0nv4",
+  "brandId": "brand-ms2sp5s9-yy5ah",
+  "reviewId": "b8a4b2b772fd6af61a4dc29f2ddf4cd89f5156414521b3cb1405170bea842f83",
+  "composerUrl": "https://www.izop.ai/composer?edit=cmxyxng030002h87ecmfq0nv4",
+  "video": {
+    "id": "video-ecd559528424b9b205adc73033d0ee926c4ccb1b40b4418469664f7f85eb3bc4",
+    "name": "Claude x iZop - 3D Motion Reel v3.mp4 · 1080P",
+    "seconds": 36.13,
+    "resolution": "1080x1920",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/ecd559528424b9b205adc73033d0ee926c4ccb1b40b4418469664f7f85eb3bc4.mp4"
+  },
+  "targets": [
+    {
+      "platform": "INSTAGRAM",
+      "socialAccountId": "cmvcpspea003tr6wt8abft4l1"
+    },
+    {
+      "platform": "FACEBOOK",
+      "socialAccountId": "cms2suf0d0001yfbuzxtrgdhw"
+    },
+    {
+      "platform": "TIKTOK",
+      "socialAccountId": "cmvjtf4490001co1tx3x2ab6a"
+    },
+    {
+      "platform": "YOUTUBE",
+      "socialAccountId": "cmwat0yie000bvpm82ngvnr1n"
+    },
+    {
+      "platform": "TWITTER",
+      "socialAccountId": "cmwatinpv000fvldj6x34vhao"
+    },
+    {
+      "platform": "LINKEDIN",
+      "socialAccountId": "cmwawff6t0001zcpk7a5es94a"
+    },
+    {
+      "platform": "THREADS",
+      "socialAccountId": "cmwat47ur00016iqyyivxwfqp"
+    }
+  ],
+  "captions": {
+    "INSTAGRAM": "Comment iZop and I’ll DM you the link.\n\nI connected Claude to my social media workflow. From one chat, I can plan content, generate visuals, edit videos, manage engagement and schedule posts across my socials.\n\n#ClaudeAI #AIContentCreation #ContentCreators #SocialMediaMarketing #iZopAI",
+    "FACEBOOK": "Comment iZop and I’ll send you the link in Messenger.\n\nHere’s how I connect Claude to iZop to manage my content workflow, engagement and analytics from one conversation. You can get started for free.\n\n#ClaudeAI #SocialMediaManagement #ContentCreation #AIMarketing #iZopAI",
+    "TIKTOK": "Connect Claude → izop.ai → AI agents → Claude\n\nFrom idea to published content in one chat. Here’s how I connect Claude to my social media workflow.\n\n#ClaudeAI #AITools #ContentCreator #SocialMedia #iZopAI",
+    "YOUTUBE": "Connect Claude to Instagram and Run Your Content Workflow\n\nConnect Claude → izop.ai → AI agents → Claude\n\nSee how to connect Claude with iZop to plan content, generate images and videos, edit footage, manage engagement, analyze performance and schedule across your connected socials.\n\n#ClaudeAI #AIContentCreation #SocialMediaMarketing #AITools #iZopAI",
+    "TWITTER": "Claude just annihilated Instagram.\n\nCreate, edit and schedule content, manage replies and check analytics from one chat with iZop.\n\nConnect Claude: https://www.izop.ai/ai-mode/claude\n\n#ClaudeAI #AI #SocialMedia #Creators #iZopAI",
+    "THREADS": "Connect Claude → izop.ai → AI agents → Claude\n\nImagine asking your AI chat to look at your performance, plan next week’s posts and help create and schedule the content. I connected Claude to iZop to do exactly that.\n\n#ClaudeAI #ContentCreators #AIMarketing #SocialMedia #iZopAI",
+    "LINKEDIN": "One brief can drive an entire social media workflow.\n\nI connected Claude to iZop to plan content, generate visuals, edit video, manage engagement, analyze results and schedule posts across connected platforms. Here’s how to set it up.\n\nConnect Claude: https://www.izop.ai/ai-mode/claude\n\n#ClaudeAI #AIMarketing #SocialMediaManagement #ContentStrategy #iZopAI"
+  },
+  "commentAutomation": {
+    "postId": "cmxyxng030002h87ecmfq0nv4",
+    "status": "DRAFT",
+    "platforms": [
+      "INSTAGRAM",
+      "FACEBOOK"
+    ],
+    "commentAutomation": {
+      "title": "Connect Claude to iZop",
+      "guideUrl": "https://www.izop.ai/ai-mode/claude",
+      "keywords": [
+        "IZOP"
+      ],
+      "offerKind": "content_guide",
+      "matchAnyComment": true,
+      "hideKeywordComments": false
+    },
+    "verified": true,
+    "next": "The guide delivery is saved for every eligible top-level comment on this draft. It starts only after the post is published. Test with a non-keyword comment from another account after publishing."
+  },
+  "platformPreviewChecks": [
+    {
+      "platform": "INSTAGRAM",
+      "account": "guy__kogen",
+      "mediaCount": 1,
+      "missingMedia": null,
+      "exactAsset": true,
+      "coverOptions": {
+        "custom": true,
+        "frame": true
+      }
+    },
+    {
+      "platform": "TIKTOK",
+      "account": "guykogen",
+      "mediaCount": 1,
+      "missingMedia": null,
+      "exactAsset": true,
+      "coverOptions": {
+        "custom": false,
+        "frame": true
+      }
+    },
+    {
+      "platform": "YOUTUBE",
+      "account": "guy_kogen",
+      "mediaCount": 1,
+      "missingMedia": null,
+      "exactAsset": true,
+      "coverOptions": {
+        "custom": true,
+        "frame": true
+      }
+    },
+    {
+      "platform": "FACEBOOK",
+      "account": "Guy kogen",
+      "mediaCount": 1,
+      "missingMedia": null,
+      "exactAsset": true,
+      "coverOptions": {
+        "custom": false,
+        "frame": false
+      }
+    },
+    {
+      "platform": "TWITTER",
+      "account": "Guy__kogen",
+      "mediaCount": 1,
+      "missingMedia": null,
+      "exactAsset": true,
+      "coverOptions": {
+        "custom": false,
+        "frame": true
+      }
+    },
+    {
+      "platform": "LINKEDIN",
+      "account": "guy kogen",
+      "mediaCount": 1,
+      "missingMedia": null,
+      "exactAsset": true,
+      "coverOptions": {
+        "custom": true,
+        "frame": true
+      }
+    },
+    {
+      "platform": "THREADS",
+      "account": "guy__kogen",
+      "mediaCount": 1,
+      "missingMedia": null,
+      "exactAsset": true,
+      "coverOptions": {
+        "custom": false,
+        "frame": true
+      }
+    }
+  ],
+  "liveDeliveryTest": "pending publication and independent commenter test"
+}

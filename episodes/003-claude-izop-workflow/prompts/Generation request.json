@@ -1,0 +1,46 @@
+{
+  "status": "awaiting exact quote approval",
+  "quote": {
+    "quoteId": "58afac35-dd68-4de1-9f2e-489a7d3661e3",
+    "sparks": 204,
+    "kind": "video",
+    "autoApprove": false,
+    "modelId": "happywan",
+    "model": "HappyWan",
+    "resolution": "480p",
+    "workflow": "image-to-video",
+    "seconds": 38,
+    "billedSeconds": 38,
+    "referenceBilledSeconds": 0,
+    "imageIds": [
+      "import-e65987f3072a407d23ddfd97b3812be8",
+      "upload-9788c9c3-a986-4ff3-b30e-fb93e6dcf85b",
+      "upload-08fb8ff7-cc76-49ed-9c38-d7c160692b59"
+    ],
+    "videoIds": []
+  },
+  "request": {
+    "brandId": "brand-default",
+    "avatarId": "05cb7994-3b2e-4b74-bdec-7c68abb18430",
+    "modelId": "happywan",
+    "workflow": "image-to-video",
+    "aspectRatio": "9:16",
+    "resolution": "480p",
+    "seconds": 38,
+    "audioId": "007e4201-b428-4ac3-aff1-7f8545d21f17",
+    "useAvatarAudio": false,
+    "imageIds": [
+      "import-e65987f3072a407d23ddfd97b3812be8",
+      "upload-9788c9c3-a986-4ff3-b30e-fb93e6dcf85b",
+      "upload-08fb8ff7-cc76-49ed-9c38-d7c160692b59"
+    ],
+    "videoIds": [],
+    "dialogue": "Claude just annihilated Instagram. You can now manage your entire content creation workflow, social media engagement, and analytics directly from Claude. Here's how to set it up. Open Claude, go to Plugins, add the iZop Studio connector, and sign in for free. Then ask Claude to analyze your social media performance and plan next week's content. It can write your scripts, generate images and videos, edit your footage, manage your comments and messages, and schedule content across all your connected socials. Comment AI, and I'll send you the full setup guide.",
+    "direction": "CAMERA: One uninterrupted 9:16 talking-head take, eye-level, close head-and-shoulders matching the approved shot. Face fills frame, direct lens contact, keep exact dark navy charcoal studio, cool blue off-camera rim, violet glow, olive suede overshirt and ivory tee. No visible blue tube. Preserve Guy's actual face, iris color, teeth, hair and proportions. Begin speaking immediately with confident emphasis on 'annihilated Instagram', lively eyebrows and slight forward lean. Keep elevated conversational energy, varied pitch, rhythmic stresses and purposeful short hand gestures entering the lower frame. Move head and shoulders naturally throughout, relaxed expressions and authentic small smiles. No long pauses, sluggish or rushed delivery, repetitive gesture or forced emotion. Use supplied personal voice sample for natural accent, resonance and cadence. Finish the exact dialogue inside 38 seconds; point down briefly on Comment AI. Clean dialogue, single camera view, no graphics, text, music or cutaways.",
+    "consent": true
+  },
+  "approvedStoryboard": "Storyboard/head-and-shoulders-olive-neon-v2.png",
+  "approvedOpening": "Storyboard/approved-opening-frame.png",
+  "voiceReference": "Guy Kogen - original voice, relaxed reference.wav",
+  "referenceAssetId": "import-e65987f3072a407d23ddfd97b3812be8"
+}

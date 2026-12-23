@@ -1,0 +1,374 @@
+{
+  "music": "Music/ES_A Journalist's Dream - Out To The World.mp3",
+  "music_offset": 8,
+  "cues": [
+    {
+      "time": 0.65,
+      "file": "Sound effects/Click Tap Pop/ES_User Interface, Click, Button Press Click, Tap, Video Game, Main Menu, Select, Positive 03 - Epidemic Sound.mp3",
+      "offset": 0,
+      "duration": 0.4,
+      "peak": 0.11,
+      "action": "Hook emphasis"
+    },
+    {
+      "time": 3.63,
+      "file": "Sound effects/Whoosh Swoosh/ES_Swooshes, Whoosh, Short, Mid Freq, Tonal - Epidemic Sound.mp3",
+      "offset": 0.28,
+      "duration": 0.63,
+      "peak": 0.1,
+      "action": "Studio reveal"
+    },
+    {
+      "time": 5.82,
+      "file": "Sound effects/Click Tap Pop/ES_User Interface, Click, Sci Fi Games, UI Menu, Very Short, Open 11 - Epidemic Sound.mp3",
+      "offset": 0,
+      "duration": 0.45,
+      "peak": 0.095,
+      "action": "Inbox reveal"
+    },
+    {
+      "time": 7.46,
+      "file": "Sound effects/Click Tap Pop/ES_User Interface, Click, Button Press Click, Tap, Video Game, Main Menu, Select, Positive 05 - Epidemic Sound.mp3",
+      "offset": 0,
+      "duration": 0.42,
+      "peak": 0.09,
+      "action": "Analytics reveal"
+    },
+    {
+      "time": 10.4,
+      "file": "Sound effects/Whoosh Swoosh/ES_Swooshes, Whoosh, Designed, Generic, Air - Epidemic Sound.mp3",
+      "offset": 0.07,
+      "duration": 0.45,
+      "peak": 0.085,
+      "action": "Return to presenter"
+    },
+    {
+      "time": 11.75,
+      "file": "Sound effects/Whoosh Swoosh/ES_Swooshes, Whoosh, Short, Mid Freq, Dry 02 - Epidemic Sound.mp3",
+      "offset": 0.26,
+      "duration": 0.68,
+      "peak": 0.1,
+      "action": "Claude tutorial"
+    },
+    {
+      "time": 12.05,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.12,
+      "peak": 0.075,
+      "action": "Search typing"
+    },
+    {
+      "time": 12.18,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.12,
+      "peak": 0.075,
+      "action": "Search typing"
+    },
+    {
+      "time": 12.27,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.12,
+      "peak": 0.075,
+      "action": "Search typing"
+    },
+    {
+      "time": 12.42,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.12,
+      "peak": 0.075,
+      "action": "Search typing"
+    },
+    {
+      "time": 12.95,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Mouse, Wireless, Small, Clicks, Multiple - Epidemic Sound.mp3",
+      "offset": 0.17,
+      "duration": 0.2,
+      "peak": 0.12,
+      "action": "Choose iZop"
+    },
+    {
+      "time": 13.49,
+      "file": "Sound effects/Click Tap Pop/ES_User Interface, Click, Sci Fi Games, UI Menu, Very Short, Open 16 - Epidemic Sound.mp3",
+      "offset": 0.07,
+      "duration": 0.4,
+      "peak": 0.095,
+      "action": "Connector dialog"
+    },
+    {
+      "time": 14.93,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Mouse, Wireless, Small, Clicks, Multiple - Epidemic Sound.mp3",
+      "offset": 0.7,
+      "duration": 0.24,
+      "peak": 0.13,
+      "action": "Continue"
+    },
+    {
+      "time": 15.37,
+      "file": "Sound effects/iZop Team/ES_User Interface, Alert, Tonal, Digital Button Confirm - Epidemic Sound.mp3",
+      "offset": 0,
+      "duration": 1.15,
+      "peak": 0.1,
+      "action": "Connection confirmation"
+    },
+    {
+      "time": 17.1,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.065,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.18,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.07300000000000001,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.213,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.081,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.299,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.065,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.372,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.07300000000000001,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.407,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.081,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.498,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.065,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.564,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.07300000000000001,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.602,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.081,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.696,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.065,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.755,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.07300000000000001,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.798,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.081,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.894,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.065,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.946,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.07300000000000001,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 17.995,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.081,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 18.091,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.065,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 18.137,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.07300000000000001,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 18.192,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.081,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 18.288,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.065,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 18.328,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.07300000000000001,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 18.39,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.081,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 18.483,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.065,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 18.52,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.07300000000000001,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 18.589,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Keyboard, Laptop, Notebook, Spacebar Press - Epidemic Sound.mp3",
+      "offset": 0.004,
+      "duration": 0.1,
+      "peak": 0.081,
+      "action": "Prompt typing"
+    },
+    {
+      "time": 19.23,
+      "file": "Sound effects/Click Tap Pop/ES_Computers, Keyboard & Mouse, Mouse, Wireless, Small, Clicks, Multiple - Epidemic Sound.mp3",
+      "offset": 1.49,
+      "duration": 0.24,
+      "peak": 0.12,
+      "action": "Send prompt demonstration"
+    },
+    {
+      "time": 19.7,
+      "file": "Sound effects/Whoosh Swoosh/ES_Swooshes, Whoosh, Short, Mid Freq, Dry 01 - Epidemic Sound.mp3",
+      "offset": 0.15,
+      "duration": 0.48,
+      "peak": 0.085,
+      "action": "Calendar reveal"
+    },
+    {
+      "time": 22.3,
+      "file": "Sound effects/Click Tap Pop/ES_User Interface, Click, Button Press Click, Tap, Video Game, Main Menu, Select, Positive 03 - Epidemic Sound.mp3",
+      "offset": 0,
+      "duration": 0.4,
+      "peak": 0.09,
+      "action": "Write scripts"
+    },
+    {
+      "time": 23.11,
+      "file": "Sound effects/Sound library/ES_Scifi, Mechanism, Cybertech, Transformation Activation 01 - Epidemic Sound.mp3",
+      "offset": 0.09,
+      "duration": 0.79,
+      "peak": 0.085,
+      "action": "Generate media"
+    },
+    {
+      "time": 25.14,
+      "file": "Sound effects/Whoosh Swoosh/ES_Swooshes, Whoosh, Short, High Freq, Dry - Epidemic Sound.mp3",
+      "offset": 0.24,
+      "duration": 0.35,
+      "peak": 0.082,
+      "action": "Edit footage"
+    },
+    {
+      "time": 26.52,
+      "file": "Sound effects/Click Tap Pop/ES_User Interface, Click, Sci Fi Games, UI Menu, Very Short, Open 11 - Epidemic Sound.mp3",
+      "offset": 0,
+      "duration": 0.45,
+      "peak": 0.09,
+      "action": "Manage comments"
+    },
+    {
+      "time": 29.03,
+      "file": "Sound effects/Sound library/ES_User Interface, Click, UI Buttons, Confirm, Light - Epidemic Sound.mp3",
+      "offset": 0,
+      "duration": 0.67,
+      "peak": 0.095,
+      "action": "Schedule posts"
+    },
+    {
+      "time": 33.04,
+      "file": "Sound effects/iZop Team/ES_Games, Video, Positive, Shimmer, Bright - Epidemic Sound.mp3",
+      "offset": 0,
+      "duration": 1.91,
+      "peak": 0.11,
+      "action": "Comment iZop"
+    }
+  ]
+}

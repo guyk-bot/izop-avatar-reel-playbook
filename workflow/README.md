@@ -1,5 +1,7 @@
 # Production workflow
 
+For the Claude + iZop talking-head 3D motion workflow, start with [Episode 003’s new-version workflow](../episodes/003-claude-izop-workflow/REPRODUCE.md). It uses HappyWan 480p speaking takes, verified native speech, exact retimed audio, original Blender animation, live Claude UI with the presenter visible, and one approved 1080p upscale. The episode-specific model, CTA and timing take precedence.
+
 ## 1. Set the brief
 
 For split-screen Muse creator transformations, start with [Episode 002’s new-version workflow](../episodes/002-muse-creator-transformation/REPRODUCE.md#b-make-your-own-version). It uses a locked base master, answer-frame top edits and the exact archived sound library. The remainder of this page records Episode 001’s single-presenter workflow.

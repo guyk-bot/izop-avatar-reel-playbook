@@ -1,0 +1,497 @@
+{
+  "file": "Claude x iZop - 3D Motion Reel v2.mp4",
+  "expected": "Claude just annihilated Instagram. You can now manage your entire content creation workflow, social media engagement, and analytics directly from Claude. Here's how to set it up. Open Claude, go to Plugins, add the iZop Studio connector, and sign in for free. Then ask Claude to analyze your social media performance and plan next week's content. It can write your scripts, generate images and videos, edit your footage, manage your comments and messages, and schedule content across all your connected socials. Comment iZop, and I'll send you the link.",
+  "heard": "Claude just annihilated Instagram. You can now manage your entire content creation workflow, social media engagement, and analytics directly from Claude. Here's how to set it up. Open Claude, go to plugins, add the iZop Studio Connector and sign in for free. Then ask Claude to analyze your social media performance and plan next week's content. It can write your scripts, generate images and videos, edit your footage, manage your comments and messages and schedule content across all your connected socials. Comment iZop and I'll send you the link.",
+  "differences": [],
+  "spoken_seconds": 35.72,
+  "words_per_minute": 149.5,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Claude just annihilated Instagram.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.32,
+          "word": "Claude"
+        },
+        {
+          "start": 0.32,
+          "end": 0.68,
+          "word": "just"
+        },
+        {
+          "start": 0.68,
+          "end": 1.66,
+          "word": "annihilated"
+        },
+        {
+          "start": 1.66,
+          "end": 2.0,
+          "word": "Instagram."
+        }
+      ]
+    },
+    {
+      "start": 2.64,
+      "end": 8.24,
+      "text": "You can now manage your entire content creation workflow, social media engagement, and analytics",
+      "words": [
+        {
+          "start": 2.64,
+          "end": 2.7,
+          "word": "You"
+        },
+        {
+          "start": 2.7,
+          "end": 2.84,
+          "word": "can"
+        },
+        {
+          "start": 2.84,
+          "end": 3.06,
+          "word": "now"
+        },
+        {
+          "start": 3.06,
+          "end": 3.4,
+          "word": "manage"
+        },
+        {
+          "start": 3.4,
+          "end": 3.58,
+          "word": "your"
+        },
+        {
+          "start": 3.58,
+          "end": 3.82,
+          "word": "entire"
+        },
+        {
+          "start": 3.82,
+          "end": 4.6,
+          "word": "content"
+        },
+        {
+          "start": 4.6,
+          "end": 4.9,
+          "word": "creation"
+        },
+        {
+          "start": 4.9,
+          "end": 5.42,
+          "word": "workflow,"
+        },
+        {
+          "start": 5.96,
+          "end": 6.3,
+          "word": "social"
+        },
+        {
+          "start": 6.3,
+          "end": 6.66,
+          "word": "media"
+        },
+        {
+          "start": 6.66,
+          "end": 7.14,
+          "word": "engagement,"
+        },
+        {
+          "start": 7.72,
+          "end": 7.8,
+          "word": "and"
+        },
+        {
+          "start": 7.8,
+          "end": 8.24,
+          "word": "analytics"
+        }
+      ]
+    },
+    {
+      "start": 8.8,
+      "end": 15.16,
+      "text": "directly from Claude. Here's how to set it up. Open Claude, go to plugins, add the iZop Studio Connector",
+      "words": [
+        {
+          "start": 8.8,
+          "end": 9.18,
+          "word": "directly"
+        },
+        {
+          "start": 9.18,
+          "end": 9.82,
+          "word": "from"
+        },
+        {
+          "start": 9.82,
+          "end": 10.02,
+          "word": "Claude."
+        },
+        {
+          "start": 10.4,
+          "end": 10.6,
+          "word": "Here's"
+        },
+        {
+          "start": 10.6,
+          "end": 10.7,
+          "word": "how"
+        },
+        {
+          "start": 10.7,
+          "end": 10.84,
+          "word": "to"
+        },
+        {
+          "start": 10.84,
+          "end": 11.0,
+          "word": "set"
+        },
+        {
+          "start": 11.0,
+          "end": 11.12,
+          "word": "it"
+        },
+        {
+          "start": 11.12,
+          "end": 11.28,
+          "word": "up."
+        },
+        {
+          "start": 11.48,
+          "end": 11.62,
+          "word": "Open"
+        },
+        {
+          "start": 11.62,
+          "end": 11.9,
+          "word": "Claude,"
+        },
+        {
+          "start": 12.58,
+          "end": 12.64,
+          "word": "go"
+        },
+        {
+          "start": 12.64,
+          "end": 12.8,
+          "word": "to"
+        },
+        {
+          "start": 12.8,
+          "end": 12.98,
+          "word": "plugins,"
+        },
+        {
+          "start": 13.52,
+          "end": 13.7,
+          "word": "add"
+        },
+        {
+          "start": 13.7,
+          "end": 13.88,
+          "word": "the"
+        },
+        {
+          "start": 13.88,
+          "end": 14.26,
+          "word": "iZop"
+        },
+        {
+          "start": 14.26,
+          "end": 14.56,
+          "word": "Studio"
+        },
+        {
+          "start": 14.56,
+          "end": 15.16,
+          "word": "Connector"
+        }
+      ]
+    },
+    {
+      "start": 15.16,
+      "end": 21.42,
+      "text": "and sign in for free. Then ask Claude to analyze your social media performance and plan next week's",
+      "words": [
+        {
+          "start": 15.16,
+          "end": 15.46,
+          "word": "and"
+        },
+        {
+          "start": 15.46,
+          "end": 15.72,
+          "word": "sign"
+        },
+        {
+          "start": 15.72,
+          "end": 15.94,
+          "word": "in"
+        },
+        {
+          "start": 15.94,
+          "end": 16.1,
+          "word": "for"
+        },
+        {
+          "start": 16.1,
+          "end": 16.38,
+          "word": "free."
+        },
+        {
+          "start": 16.9,
+          "end": 16.9,
+          "word": "Then"
+        },
+        {
+          "start": 16.9,
+          "end": 17.14,
+          "word": "ask"
+        },
+        {
+          "start": 17.14,
+          "end": 17.48,
+          "word": "Claude"
+        },
+        {
+          "start": 17.48,
+          "end": 17.8,
+          "word": "to"
+        },
+        {
+          "start": 17.8,
+          "end": 18.16,
+          "word": "analyze"
+        },
+        {
+          "start": 18.16,
+          "end": 18.6,
+          "word": "your"
+        },
+        {
+          "start": 18.6,
+          "end": 18.84,
+          "word": "social"
+        },
+        {
+          "start": 18.84,
+          "end": 19.26,
+          "word": "media"
+        },
+        {
+          "start": 19.26,
+          "end": 19.6,
+          "word": "performance"
+        },
+        {
+          "start": 19.6,
+          "end": 20.24,
+          "word": "and"
+        },
+        {
+          "start": 20.24,
+          "end": 20.5,
+          "word": "plan"
+        },
+        {
+          "start": 20.5,
+          "end": 20.96,
+          "word": "next"
+        },
+        {
+          "start": 20.96,
+          "end": 21.42,
+          "word": "week's"
+        }
+      ]
+    },
+    {
+      "start": 21.42,
+      "end": 27.84,
+      "text": "content. It can write your scripts, generate images and videos, edit your footage, manage your comments",
+      "words": [
+        {
+          "start": 21.42,
+          "end": 21.78,
+          "word": "content."
+        },
+        {
+          "start": 22.14,
+          "end": 22.24,
+          "word": "It"
+        },
+        {
+          "start": 22.24,
+          "end": 22.36,
+          "word": "can"
+        },
+        {
+          "start": 22.36,
+          "end": 22.56,
+          "word": "write"
+        },
+        {
+          "start": 22.56,
+          "end": 22.76,
+          "word": "your"
+        },
+        {
+          "start": 22.76,
+          "end": 23.1,
+          "word": "scripts,"
+        },
+        {
+          "start": 23.1,
+          "end": 23.72,
+          "word": "generate"
+        },
+        {
+          "start": 23.72,
+          "end": 24.38,
+          "word": "images"
+        },
+        {
+          "start": 24.38,
+          "end": 24.8,
+          "word": "and"
+        },
+        {
+          "start": 24.8,
+          "end": 25.14,
+          "word": "videos,"
+        },
+        {
+          "start": 25.14,
+          "end": 25.88,
+          "word": "edit"
+        },
+        {
+          "start": 25.88,
+          "end": 26.12,
+          "word": "your"
+        },
+        {
+          "start": 26.12,
+          "end": 26.54,
+          "word": "footage,"
+        },
+        {
+          "start": 26.94,
+          "end": 27.2,
+          "word": "manage"
+        },
+        {
+          "start": 27.2,
+          "end": 27.46,
+          "word": "your"
+        },
+        {
+          "start": 27.46,
+          "end": 27.84,
+          "word": "comments"
+        }
+      ]
+    },
+    {
+      "start": 27.84,
+      "end": 35.72,
+      "text": "and messages and schedule content across all your connected socials. Comment iZop and I'll send you the link.",
+      "words": [
+        {
+          "start": 27.84,
+          "end": 28.48,
+          "word": "and"
+        },
+        {
+          "start": 28.48,
+          "end": 28.88,
+          "word": "messages"
+        },
+        {
+          "start": 28.88,
+          "end": 29.52,
+          "word": "and"
+        },
+        {
+          "start": 29.52,
+          "end": 30.02,
+          "word": "schedule"
+        },
+        {
+          "start": 30.02,
+          "end": 30.46,
+          "word": "content"
+        },
+        {
+          "start": 30.46,
+          "end": 30.92,
+          "word": "across"
+        },
+        {
+          "start": 30.92,
+          "end": 31.44,
+          "word": "all"
+        },
+        {
+          "start": 31.44,
+          "end": 31.7,
+          "word": "your"
+        },
+        {
+          "start": 31.7,
+          "end": 32.06,
+          "word": "connected"
+        },
+        {
+          "start": 32.06,
+          "end": 32.86,
+          "word": "socials."
+        },
+        {
+          "start": 33.06,
+          "end": 33.26,
+          "word": "Comment"
+        },
+        {
+          "start": 33.26,
+          "end": 34.14,
+          "word": "iZop"
+        },
+        {
+          "start": 34.14,
+          "end": 34.88,
+          "word": "and"
+        },
+        {
+          "start": 34.88,
+          "end": 35.04,
+          "word": "I'll"
+        },
+        {
+          "start": 35.04,
+          "end": 35.22,
+          "word": "send"
+        },
+        {
+          "start": 35.22,
+          "end": 35.4,
+          "word": "you"
+        },
+        {
+          "start": 35.4,
+          "end": 35.52,
+          "word": "the"
+        },
+        {
+          "start": 35.52,
+          "end": 35.72,
+          "word": "link."
+        }
+      ]
+    }
+  ]
+}
